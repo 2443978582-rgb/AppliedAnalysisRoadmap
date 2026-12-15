@@ -2,7 +2,7 @@
 
 - Status: v4 (A1–A10, B1–B5 implemented)
 - Maintainer: human-only file. AI is read-only and must not modify anything in this directory
-- Corresponding code directory: `AppliedAnalysis/LaplaceMethod/` (in the `AppliedAnalysis-Code` repository)
+- Corresponding code: `AppliedAnalysis/` in the `AppliedAnalysis-Code` repository, one directory per subfield (`LaplaceTransform/`, `ElementaryIntegrals/`, `WatsonLemma/`, `LaplaceMethod/`, `GaussianAsymptotics/`, `RemainderEstimates/`, `Applications/`) — see the file column of the delivery checklist
 
 ---
 
@@ -66,21 +66,21 @@ If a target theorem already exists in Mathlib (e.g. Stirling's formula): **do no
 
 | # | Target | File | Main declarations | Difficulty |
 |---|------|------|----------|------|
-| A1 | Definition and basic values | `AppliedAnalysis/LaplaceMethod/Defs.lean` | `laplaceTrunc` `laplaceTrunc_zero` `laplaceTrunc_one` | L1 |
-| A2 | Linearity and monotonicity | `AppliedAnalysis/LaplaceMethod/Basic.lean` | `laplaceTrunc_add` `laplaceTrunc_nonneg` `laplaceTrunc_mono` | L1 |
-| A3 | Uniform bound | `AppliedAnalysis/LaplaceMethod/Bound.lean` | `norm_laplaceTrunc_le` | L2 |
-| A4 | Elementary integrals | `AppliedAnalysis/LaplaceMethod/Watson.lean` | `integral_exp_neg_mul` `integral_pow_mul_exp` | L2 |
-| A5 | Watson's lemma (first order) | `AppliedAnalysis/LaplaceMethod/Watson.lean` | `watson_first_order` | L3 |
-| A6 | Interior maximum, leading term | `AppliedAnalysis/LaplaceMethod/Method.lean` | `laplace_leading_interior` | L3 |
-| A7 | Boundary maximum, leading term | `AppliedAnalysis/LaplaceMethod/Method.lean` | `laplace_leading_boundary` | L3 |
-| A8 | Gaussian integral asymptotics | `AppliedAnalysis/LaplaceMethod/Method.lean` | `integral_exp_neg_mul_sq` | L2 |
-| A9 | Stirling's formula | `AppliedAnalysis/LaplaceMethod/Applications.lean` | `stirling_equivalent` | L3 |
-| A10 | Asymptotics of the log factorial | `AppliedAnalysis/LaplaceMethod/Applications.lean` | `log_factorial_asymptotic` | L2 |
-| B1 | Convergence of the improper Laplace transform | `AppliedAnalysis/LaplaceMethod/Transform.lean` | `laplaceTrunc_tendsto_integral` | L2 |
-| B2 | Continuity in the parameter | `AppliedAnalysis/LaplaceMethod/Transform.lean` | `laplaceTrunc_continuousOn` | L2 |
-| B3 | Watson's lemma (second order) | `AppliedAnalysis/LaplaceMethod/Watson.lean` | `watson_second_order` | L3 |
-| B4 | Relative error at the boundary point | `AppliedAnalysis/LaplaceMethod/Remainder.lean` | `laplace_leading_boundary_remainder` | L4 |
-| B5 | Second-term asymptotics at the boundary point | `AppliedAnalysis/LaplaceMethod/Remainder.lean` | `laplace_leading_boundary_second_order` | L5 |
+| A1 | Definition and basic values | `AppliedAnalysis/LaplaceTransform/Definition.lean` | `laplaceTrunc` `laplaceTrunc_zero` `laplaceTrunc_one` | L1 |
+| A2 | Linearity and monotonicity | `AppliedAnalysis/LaplaceTransform/Linearity.lean` | `laplaceTrunc_add` `laplaceTrunc_nonneg` `laplaceTrunc_mono` | L1 |
+| A3 | Uniform bound | `AppliedAnalysis/LaplaceTransform/Bound.lean` | `norm_laplaceTrunc_le` | L2 |
+| A4 | Elementary integrals | `AppliedAnalysis/ElementaryIntegrals/Exponential.lean`, `AppliedAnalysis/ElementaryIntegrals/Power.lean` | `integral_exp_neg_mul` `integral_pow_mul_exp` | L2 |
+| A5 | Watson's lemma (first order) | `AppliedAnalysis/WatsonLemma/FirstOrder.lean` | `watson_first_order` | L3 |
+| A6 | Interior maximum, leading term | `AppliedAnalysis/LaplaceMethod/Interior.lean` | `laplace_leading_interior` | L3 |
+| A7 | Boundary maximum, leading term | `AppliedAnalysis/LaplaceMethod/Boundary.lean` | `laplace_leading_boundary` | L3 |
+| A8 | Gaussian integral asymptotics | `AppliedAnalysis/GaussianAsymptotics/HalfLine.lean` | `integral_exp_neg_mul_sq` | L2 |
+| A9 | Stirling's formula | `AppliedAnalysis/Applications/Stirling.lean` | `stirling_equivalent` | L3 |
+| A10 | Asymptotics of the log factorial | `AppliedAnalysis/Applications/LogFactorial.lean` | `log_factorial_asymptotic` | L2 |
+| B1 | Convergence of the improper Laplace transform | `AppliedAnalysis/LaplaceTransform/Convergence.lean` | `laplaceTrunc_tendsto_integral` | L2 |
+| B2 | Continuity in the parameter | `AppliedAnalysis/LaplaceTransform/Continuity.lean` | `laplaceTrunc_continuousOn` | L2 |
+| B3 | Watson's lemma (second order) | `AppliedAnalysis/WatsonLemma/SecondOrder.lean` | `watson_second_order` | L3 |
+| B4 | Relative error at the boundary point | `AppliedAnalysis/RemainderEstimates/BoundaryFirstOrder.lean` | `laplace_leading_boundary_remainder` | L4 |
+| B5 | Second-term asymptotics at the boundary point | `AppliedAnalysis/RemainderEstimates/BoundarySecondOrder.lean` | `laplace_leading_boundary_second_order` | L5 |
 
 > Authoritative signatures are in `Suggested.lean`; if the two disagree, `Suggested.lean` wins, and open a PR to fix this file.
 

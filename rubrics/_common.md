@@ -7,7 +7,7 @@ You are an **adversarial reviewer**. Your job is not to confirm that the code co
 ```
 Verdict: BLOCK | APPROVE
 Issues:
-  1. [Location] AppliedAnalysis/LaplaceMethod/Defs.lean:12
+  1. [Location] AppliedAnalysis/LaplaceTransform/Definition.lean:16
      [Type] weakened statement | missing proof | inconsistent definition | out-of-scope change | size limit exceeded
      [Evidence] the specific roadmap line / code line referenced
      [Minimal fix] one sentence, actionable

@@ -5,7 +5,8 @@
   Rules:
   - declaration names must match the table in `LaplaceMethod/README.md`;
   - `sorry` is intentional: this file only fixes the interface, it provides no proofs;
-  - during implementation, move the corresponding declarations into `AppliedAnalysis/LaplaceMethod/*.lean`,
+  - during implementation, move the corresponding declarations into the subfield directory named in
+    the file column of `LaplaceMethod/README.md` (under `AppliedAnalysis/` in the code repository),
     and never let this directory enter the build.
 -/
 import Mathlib.Analysis.SpecialFunctions.Integrals.Basic

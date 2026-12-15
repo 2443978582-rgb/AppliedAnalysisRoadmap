@@ -35,7 +35,7 @@ AppliedAnalysisRoadmap/
 
 | Area | Status | Items | Code in |
 |------|--------|-------|---------|
-| [LaplaceMethod](LaplaceMethod/README.md) | v4 — implemented | 15 (A1–A10, B1–B5) | `AppliedAnalysis/LaplaceMethod/` |
+| [LaplaceMethod](LaplaceMethod/README.md) | v4 — implemented | 15 (A1–A10, B1–B5) | `AppliedAnalysis/` — 7 subfield directories |
 
 ## Rules
 
