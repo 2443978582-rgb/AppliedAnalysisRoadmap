@@ -24,18 +24,36 @@ AppliedAnalysisRoadmap  ──(read)──▶  AppliedAnalysis-Code  ──(chec
 AppliedAnalysisRoadmap/
 ├── README.md              # this file: rules and index
 ├── CONTRIBUTING.md        # how to write a spec item
-├── <Area>/                # one directory per mathematical area
-│   ├── README.md          #   scope, conventions, delivery checklist, acceptance criteria
-│   └── Suggested.lean     #   authoritative signatures (with `sorry`, not built)
+├── <Area>/                # one directory per mathematical area (4 of them)
+│   ├── README.md          #   area scope, conventions, per-area acceptance criteria
+│   └── <Subfield>/        #   one directory per subfield; the directory name IS the subfield name
+│       ├── README.md      #     scope, delivery checklist, per-item acceptance details
+│       └── Suggested.lean #     authoritative signatures (with `sorry`, not built)
 ├── rubrics/               # adversarial review criteria (human judgement)
-└── _template/             # copy this to start a new area
+└── _template/             # copy this to start a new area / subfield
 ```
+
+Two levels, never three: an area directory contains only `README.md` and subfield directories; a
+subfield directory contains exactly one `README.md` and one `Suggested.lean`. Material inside a
+subfield is organized by *item* (one checklist row ⇄ one file in the code repository), not by a
+further directory level.
 
 ## Areas
 
-| Area | Status | Items | Code in |
-|------|--------|-------|---------|
-| [LaplaceMethod](LaplaceMethod/README.md) | v4 — implemented | 15 (A1–A10, B1–B5) | `AppliedAnalysis/` — 7 subfield directories |
+The four areas are the four branches of the uploaded classification figure
+(«3. 应用分析 / Applied Analysis»). Every subfield of the figure has its own directory; the ones that
+had no code yet are specified here first and implemented later.
+
+| Area | Subfields | Status | Items | Code in |
+|------|-----------|--------|-------|---------|
+| [LaplaceMethod](LaplaceMethod/README.md) | ElementaryIntegrals, LaplaceAsymptotics, LargeDeviations | v5 — 2 of 3 subfields implemented | 15 | `AppliedAnalysis/LaplaceMethod/` |
+| [AsymptoticExpansions](AsymptoticExpansions/README.md) | TaylorRemainder, WatsonLemma, StirlingFormula, GammaAsymptotics | v4 — 3 of 4 subfields implemented | 10 | `AppliedAnalysis/AsymptoticExpansions/` |
+| [DifferentialEquations](DifferentialEquations/README.md) | ODESolving, SingularPerturbation, BoundaryLayer | v0 — spec only, no code yet | 9 | not created yet |
+| [SpecialFunctions](SpecialFunctions/README.md) | Bessel, Legendre, Hypergeometric | v0 — spec only, no code yet | 9 | not created yet |
+
+Old item identifiers (`A1`–`A11`, `B1`–`B5`) are kept as-is for traceability and now live in the
+subfield directories listed above; new subfields use short prefixes (`EI`, `LD`, `TR`, `GA`, `ODE`,
+`SP`, `BL`, `BES`, `LEG`, `HGF`).
 
 ## Rules
 

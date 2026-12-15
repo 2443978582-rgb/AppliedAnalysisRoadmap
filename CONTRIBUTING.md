@@ -2,13 +2,21 @@
 
 This repository is **human-only**. AI agents may read it, never write it. That is the whole point: the specification must not be authored by the same party that implements it.
 
-## 1. Add an area
+## 1. Add an area or a subfield
 
-```bash
-cp -r _template MyArea
-```
+The layout is exactly two levels: `<Area>/<Subfield>/{README.md,Suggested.lean}`.
 
-Then fill in `MyArea/README.md` and `MyArea/Suggested.lean` using sections 1–7 of the template, and add a row to the "Areas" table in the top-level `README.md`.
+- **New area**: create `<Area>/README.md` (scope, subfield table, conventions, area-wide acceptance
+  criteria) and add a row to the "Areas" table in the top-level `README.md`. An area directory holds
+  no `Suggested.lean` of its own.
+- **New subfield**:
+  ```bash
+  cp -r _template <Area>/MySubfield
+  ```
+  then fill in `<Area>/MySubfield/README.md` and `<Area>/MySubfield/Suggested.lean` using sections
+  1–7 of the template, and add a row to the "Subfields" table of `<Area>/README.md`.
+
+`_template/` is therefore the *subfield* template, not the area template.
 
 ## 2. Write the delivery checklist
 
