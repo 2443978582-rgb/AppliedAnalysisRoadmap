@@ -15,6 +15,7 @@ import Mathlib.Analysis.Calculus.IteratedDeriv.Lemmas
 import Mathlib.Analysis.Calculus.Deriv.MeanValue
 import Mathlib.Analysis.SpecialFunctions.ExpDeriv
 import Mathlib.MeasureTheory.Integral.IntervalIntegral.FundThmCalculus
+import Mathlib.Order.Interval.Set.OrdConnected
 
 noncomputable section
 
@@ -24,7 +25,7 @@ namespace AppliedAnalysis.Laplace
 /-! ## ODE1 Uniqueness for the linear first-order IVP -/
 
 theorem linear_ode_unique {a b : ℝ → ℝ} {I : Set ℝ} {t₀ y₀ : ℝ}
-    (hI : IsOpen I) (ht₀ : t₀ ∈ I)
+    (hI : IsOpen I) (hIconn : I.OrdConnected) (ht₀ : t₀ ∈ I)
     (ha : ContinuousOn a I) (hb : ContinuousOn b I)
     {y z : ℝ → ℝ}
     (hy : ∀ t ∈ I, HasDerivAt y (a t * y t + b t) t) (hy₀ : y t₀ = y₀)

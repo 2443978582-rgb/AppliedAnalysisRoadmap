@@ -30,7 +30,7 @@ The minimal ODE toolkit that the perturbation subfields need, stated with `HasDe
 | Item | Convention |
 |------|------------|
 | Derivative | `HasDerivAt y (a t * y t + b t) t`; `deriv` for the function `t ↦ deriv y t` |
-| Domain | `I : Set ℝ` with `IsOpen I` and `t₀ ∈ I` |
+| Domain | `I : Set ℝ` with `IsOpen I` and `t₀ ∈ I`; for ODE1 additionally `I.OrdConnected` (see §5) |
 | Coefficient regularity | `ContinuousOn a I`, `ContinuousOn b I` — no differentiability |
 | Second order | `iteratedDeriv 2` in the equation, `deriv` in statements about `y'` |
 | Namespace | `AppliedAnalysis.Laplace` |
@@ -67,11 +67,16 @@ mentioned in the implementation PR.
 ## 5. Per-item acceptance details
 
 ### ODE1 Uniqueness
-- Premises: `IsOpen I`, `t₀ ∈ I`, `ContinuousOn a I`, `ContinuousOn b I`, and two solutions `y, z` with
-  `HasDerivAt` equations on `I` and the same initial value.
+- Premises: `IsOpen I`, `I.OrdConnected`, `t₀ ∈ I`, `ContinuousOn a I`, `ContinuousOn b I`, and two
+  solutions `y, z` with `HasDerivAt` equations on `I` and the same initial value.
 - Conclusion: `∀ t ∈ I, y t = z t`.
-- Route: `w = y - z` satisfies `w' = a w` with `w t₀ = 0`; integrate `(w²)' = 2 a w²` and use Grönwall
-  on compacts. Do **not** assume `a` bounded on `I` globally — only on the compact subinterval used.
+- Route: `w = y - z` satisfies `w' = a w` with `w t₀ = 0`; the Wronskian
+  `F t = w t · exp (-∫_{t₀}^{t} a)` has `F' = 0`, so it is constant on the segment `uIcc t₀ t` and
+  vanishes at `t₀`. Do **not** assume `a` bounded on `I` globally — only on the compact subinterval used.
+- **Correction (v1).** Earlier revisions omitted `I.OrdConnected`. Without it the statement is false:
+  for `I = {t | 1 < |t|}`, `a = b = 0`, `t₀ = 3/2`, `y = 0` and `z = 0` on `(1, ∞)`, `z = 1` on
+  `(-∞, -1)` both solve the IVP on `I` but differ at `t = -3/2`. The hypothesis is therefore part of
+  the statement, not an implementation convenience.
 
 ### ODE2 Explicit solution
 - Conclusion: the function

@@ -26,7 +26,7 @@ namespace AppliedAnalysis.Laplace
 theorem taylor_remainder_lagrange {f : ℝ → ℝ} {n : ℕ} {x₀ x : ℝ} (hx : x₀ < x)
     (hf : ContDiff ℝ (n + 1) f) :
     ∃ ξ ∈ Set.Ioo x₀ x,
-      f x = (∑ k in Finset.range (n + 1),
+      f x = (∑ k ∈ Finset.range (n + 1),
           iteratedDeriv k f x₀ * (x - x₀) ^ k / (k.factorial : ℝ))
         + iteratedDeriv (n + 1) f ξ * (x - x₀) ^ (n + 1) / ((n + 1).factorial : ℝ) := by sorry
 
