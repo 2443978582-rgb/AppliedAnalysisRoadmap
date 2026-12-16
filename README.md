@@ -1,4 +1,4 @@
-# AppliedAnalysisRoadmap
+# MathWorldRoadmap
 
 Human-owned specifications for the AppliedAnalysis formalization project — **the only place where "what to prove" is decided**.
 
