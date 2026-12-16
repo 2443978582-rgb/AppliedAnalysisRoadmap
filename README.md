@@ -15,7 +15,7 @@ AI reads this repository and implements; it never edits it. Review rules (`rubri
 The dependency direction is one-way and must stay that way:
 
 ```
-AppliedAnalysisRoadmap  ──(read)──▶  AppliedAnalysis-Code  ──(checked by)──▶  AppliedAnalysisReview
+MathWorldRoadmap  ──(read)──▶  MathWorld-Code  ──(checked by)──▶  MathWorldReview
 ```
 
 ## Layout
