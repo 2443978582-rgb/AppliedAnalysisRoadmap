@@ -92,10 +92,18 @@ rateFunction μ a       = ⨆ θ : ℝ, (θ * a - Real.log (laplaceFunctional μ
   corollary and is not part of this item.
 
 ### LD3 Rate function
-- `rateFunction μ a = ⨆ θ, (θ * a - Real.log (laplaceFunctional μ θ))`.
-- `rateFunction_nonneg`: under `[IsProbabilityMeasure μ]`, `0 ≤ rateFunction μ a` — take `θ = 0`
-  in the supremum.
-- `rateFunction_convex`: `ConvexOn ℝ Set.univ (rateFunction μ)` — a supremum of affine functions.
+- `rateFunction μ a = ⨆ θ, ENNReal.ofReal (θ * a - Real.log (laplaceFunctional μ θ))`, with
+  codomain `ℝ≥0∞`. The extended codomain is part of the specification, not a convenience: for `a`
+  outside the support of `μ` the supremum is `+∞`, and the real-valued `sSup` of an unbounded set
+  returns the junk value `0`, which makes the convexity statement false (the counterexample
+  `μ = volume.restrict (Icc 0 1)` is recorded in `Suggested.lean`).
+- `rateFunction_nonneg`: under `[IsProbabilityMeasure μ]`, `0 ≤ rateFunction μ a` — immediate in the
+  `ℝ≥0∞` codomain; the underlying real inequality is the `θ = 0` term of the supremum.
+- `rateFunction_convex`: the `ℝ≥0∞`-valued form of convexity,
+  `rateFunction μ (t * a + (1 - t) * b) ≤ ofReal t * rateFunction μ a + ofReal (1 - t) * rateFunction μ b`
+  for `0 ≤ t ≤ 1` — a supremum of affine functions is subadditive along convex combinations. The
+  literal `ConvexOn ℝ Set.univ (rateFunction μ)` cannot be stated, because `ℝ≥0∞` is not a module
+  over `ℝ` (scalars may be negative).
 - Do not attempt to prove `I a = 0 ↔ a = mean` here; that needs differentiation of the Laplace
   functional and is out of scope for this subfield.
 
