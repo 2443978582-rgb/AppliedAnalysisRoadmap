@@ -53,7 +53,7 @@ allowed for imports.
 - [ ] `#print axioms` contains only `propext` `Classical.choice` `Quot.sound`
 - [ ] Mathlib and `.lake/` are unmodified
 - [ ] the import in the root file `AppliedAnalysis.lean` is updated and `lake build --iofail` passes
-- [ ] `../AppliedAnalysisReview/scripts/source-guard.sh AppliedAnalysis` passes
+- [ ] `../../AppliedAnalysisReview/scripts/source-guard.sh AppliedAnalysis` passes
 - [ ] added ≤ 2000 lines, single file ≤ 1000 lines
 - [ ] declaration names, parameter order, and conclusions match the subfield `Suggested.lean` exactly
 - [ ] the code file lives in `AppliedAnalysis/SpecialFunctions/<Subfield>/`

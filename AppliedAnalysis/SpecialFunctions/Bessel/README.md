@@ -110,7 +110,7 @@ weakened to an `IsBigO` statement in order to land earlier.
   phase at `θ = π/2`; the integral representation itself must be proved from BES1, and the
   stationary-phase estimate must be an explicit two-sided bound. Citing DLMF 10.17.3 is not a proof.
 - Any attempt to state the asymptotics with `IsBigO` / `IsTheta` instead of `~[atTop]` is a weakened
-  statement and is rejected by §7 of `../../../AppliedAnalysis-Code/AGENTS.md`.
+  statement and is rejected by §7 of `../../../../AppliedAnalysis-Code/AGENTS.md`.
 
 ---
 
