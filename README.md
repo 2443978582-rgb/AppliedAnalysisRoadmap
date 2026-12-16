@@ -51,7 +51,7 @@ implemented later.
 | [AsymptoticExpansions](AppliedAnalysis/AsymptoticExpansions/README.md) | TaylorRemainder, WatsonLemma, StirlingFormula, GammaAsymptotics | v4 — 3 of 4 subfields implemented | 10 | `AppliedAnalysis/AsymptoticExpansions/` |
 | [DifferentialEquations](AppliedAnalysis/DifferentialEquations/README.md) | ODESolving, SingularPerturbation, BoundaryLayer | v0 — spec only, no code yet | 9 | not created yet |
 | [SpecialFunctions](AppliedAnalysis/SpecialFunctions/README.md) | Bessel, Legendre, Hypergeometric | v0 — spec only, no code yet | 9 | not created yet |
-| [Probability&Statistics](AppliedAnalysis/Probability&Statistics/README.md) | ProbabilitySpace, LimitTheorems, StatisticalInference | v0 — spec only, no code yet | 10 | not created yet |
+| [Probability&Statistics](Probability&Statistics/README.md) | ProbabilitySpace, LimitTheorems, StatisticalInference | v0 — spec only, no code yet | 10 | not created yet |
 
 Old item identifiers (`A1`–`A11`, `B1`–`B5`) are kept as-is for traceability and now live in the
 subfield directories listed above; new subfields use short prefixes (`EI`, `LD`, `TR`, `GA`, `ODE`,
