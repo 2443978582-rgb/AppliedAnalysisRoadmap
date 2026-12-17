@@ -3,7 +3,7 @@
 - Status: v0 — spec only, no code yet
 - Maintainer: human-only file. AI is read-only and must not modify anything in this directory
 - Parent area: [Probability & Statistics](../README.md)
-- Corresponding code: `MathWorld/Probability&Statistics/StatisticalInference/` (to be created on first implementation PR)
+- Corresponding code: `MathWorld/ProbabilityStatistics/StatisticalInference/` (to be created on first implementation PR)
 
 ---
 
@@ -67,10 +67,10 @@ the signature must stay the one in `Suggested.lean`.
 
 | # | Target | File | Main declarations | Difficulty |
 |---|--------|------|------------------|------------|
-| SI1 | Bias of an estimator; consistency via convergence in measure | `MathWorld/Probability&Statistics/StatisticalInference/Estimation.lean` | `bias`, `unbiased_iff`, `consistent_iff_tendstoInMeasure` | L2 |
-| SI2 | Randomized tests: size and power | `MathWorld/Probability&Statistics/StatisticalInference/HypothesisTest.lean` | `IsTest`, `testSize`, `testPower`, `testPower_mono` | L2 |
-| SI3 | Log-likelihood and existence of an MLE | `MathWorld/Probability&Statistics/StatisticalInference/MaximumLikelihood.lean` | `logLikelihood`, `IsMLEOn`, `exists_mle` | L3 |
-| SI4 | Posterior by tilting and normalising the prior | `MathWorld/Probability&Statistics/StatisticalInference/Bayesian.lean` | `posterior`, `isProbabilityMeasure_posterior`, `posterior_apply_univ` | L3 |
+| SI1 | Bias of an estimator; consistency via convergence in measure | `MathWorld/ProbabilityStatistics/StatisticalInference/Estimation.lean` | `bias`, `unbiased_iff`, `consistent_iff_tendstoInMeasure` | L2 |
+| SI2 | Randomized tests: size and power | `MathWorld/ProbabilityStatistics/StatisticalInference/HypothesisTest.lean` | `IsTest`, `testSize`, `testPower`, `testPower_mono` | L2 |
+| SI3 | Log-likelihood and existence of an MLE | `MathWorld/ProbabilityStatistics/StatisticalInference/MaximumLikelihood.lean` | `logLikelihood`, `IsMLEOn`, `exists_mle` | L3 |
+| SI4 | Posterior by tilting and normalising the prior | `MathWorld/ProbabilityStatistics/StatisticalInference/Bayesian.lean` | `posterior`, `isProbabilityMeasure_posterior`, `posterior_apply_univ` | L3 |
 
 > Authoritative signatures are in `Suggested.lean`; if the two disagree, `Suggested.lean` wins.
 
