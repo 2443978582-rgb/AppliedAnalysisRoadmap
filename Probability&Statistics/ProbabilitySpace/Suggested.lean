@@ -7,7 +7,7 @@
   - declaration names must match the table in `README.md` of this directory;
   - `sorry` is intentional: the file fixes the interface only;
   - when implementing, move the declarations into the file named in the file column of `README.md`
-    (under `AppliedAnalysis/Probability&Statistics/ProbabilitySpace/` in the code repository) and
+    (under `MathWorld/Probability&Statistics/ProbabilitySpace/` in the code repository) and
     never let this directory enter the build.
 -/
 import Mathlib.MeasureTheory.Measure.Map
@@ -21,7 +21,7 @@ noncomputable section
 open MeasureTheory Filter
 open scoped Topology ENNReal
 
-namespace AppliedAnalysis.Laplace
+namespace MathWorld.Laplace
 
 /-! ## PS1 The law of a random variable is a probability measure -/
 
@@ -56,4 +56,4 @@ theorem variance_eq_integral_sq_sub_sq {Ω : Type*} [MeasurableSpace Ω] (μ : M
 theorem variance_nonneg {Ω : Type*} [MeasurableSpace Ω] (μ : Measure Ω) [IsProbabilityMeasure μ]
     {X : Ω → ℝ} (hX : MemLp X 2 μ) : 0 ≤ variance X μ := by sorry
 
-end AppliedAnalysis.Laplace
+end MathWorld.Laplace

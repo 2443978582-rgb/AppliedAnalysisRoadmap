@@ -26,7 +26,7 @@ Each row of the checklist must contain:
 |--------|-------------|
 | `#` | stable item id (`A1`, `B2`, …). Never renumber after implementation has started |
 | Target | one sentence, the mathematical statement — not the proof strategy |
-| File | exact path under `AppliedAnalysis/`, so one item never spans two files |
+| File | exact path under `MathWorld/`, so one item never spans two files |
 | Main declarations | the fully qualified names, matching `Suggested.lean` |
 | Difficulty | `L1`–`L5`, used only for planning |
 
@@ -53,7 +53,7 @@ Every item needs, in prose:
 ## 5. Review flow
 
 1. **Spec PR** (this repository): adds or edits an item. Reviewed by a human.
-2. **Implementation PR** (AppliedAnalysis): implements exactly one item, references the item id, and self-checks with `lake build --iofail` plus the guards from `AppliedAnalysisReview`.
+2. **Implementation PR** (MathWorld): implements exactly one item, references the item id, and self-checks with `lake build --iofail` plus the guards from `MathWorldReview`.
 3. **Adversarial review** (per `rubrics/`): default verdict is BLOCK; approval requires that no defect could be found.
 
 A spec change requested after an implementation PR was opened means the implementation PR is closed, not patched.
@@ -63,4 +63,4 @@ A spec change requested after an implementation PR was opened means the implemen
 - [ ] the declaration appears in `Suggested.lean` with the final signature
 - [ ] the checklist row exists with file target and main declarations
 - [ ] the per-item acceptance section states the conclusion shape and the traps
-- [ ] the area's status line in its `README.md` is updated when the item is merged in `AppliedAnalysis-Code`
+- [ ] the area's status line in its `README.md` is updated when the item is merged in `MathWorld-Code`

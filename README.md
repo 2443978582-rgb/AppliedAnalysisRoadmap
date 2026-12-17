@@ -1,6 +1,6 @@
 # MathWorldRoadmap
 
-Human-owned specifications for the AppliedAnalysis formalization project — **the only place where "what to prove" is decided**.
+Human-owned specifications for the MathWorld formalization project — **the only place where "what to prove" is decided**.
 
 AI reads this repository and implements; it never edits it. Review rules (`rubrics/`) live here too, because they are human judgement, not mechanical automation.
 
@@ -8,9 +8,9 @@ AI reads this repository and implements; it never edits it. Review rules (`rubri
 
 | Repository | Content | Owner |
 |------------|---------|-------|
-| [AppliedAnalysis-Code](https://github.com/2443978582-rgb/AppliedAnalysis-Code) | Lean 4 proof code | AI writes, human reviews |
-| `AppliedAnalysisRoadmap` (this one) | Markdown roadmap, target signatures, rubrics | human |
-| [AppliedAnalysisReview](https://github.com/2443978582-rgb/AppliedAnalysisReview) | guard scripts, CI configuration | infrastructure |
+| [MathWorld-Code](https://github.com/2443978582-rgb/MathWorld-Code) | Lean 4 proof code | AI writes, human reviews |
+| `MathWorldRoadmap` (this one) | Markdown roadmap, target signatures, rubrics | human |
+| [MathWorldReview](https://github.com/2443978582-rgb/MathWorldReview) | guard scripts, CI configuration | infrastructure |
 
 The dependency direction is one-way and must stay that way:
 
@@ -21,7 +21,7 @@ MathWorldRoadmap  ──(read)──▶  MathWorld-Code  ──(checked by)─�
 ## Layout
 
 ```
-AppliedAnalysisRoadmap/
+MathWorldRoadmap/
 ├── README.md              # this file: rules and index
 ├── CONTRIBUTING.md        # how to write a spec item
 ├── <Area>/                # one directory per mathematical area (4 of them)
@@ -47,10 +47,10 @@ implemented later.
 
 | Area | Subfields | Status | Items | Code in |
 |------|-----------|--------|-------|---------|
-| [LaplaceMethod](AppliedAnalysis/LaplaceMethod/README.md) | ElementaryIntegrals, LaplaceAsymptotics, LargeDeviations | v5 — 2 of 3 subfields implemented | 15 | `AppliedAnalysis/LaplaceMethod/` |
-| [AsymptoticExpansions](AppliedAnalysis/AsymptoticExpansions/README.md) | TaylorRemainder, WatsonLemma, StirlingFormula, GammaAsymptotics | v4 — 3 of 4 subfields implemented | 10 | `AppliedAnalysis/AsymptoticExpansions/` |
-| [DifferentialEquations](AppliedAnalysis/DifferentialEquations/README.md) | ODESolving, SingularPerturbation, BoundaryLayer | v0 — spec only, no code yet | 9 | not created yet |
-| [SpecialFunctions](AppliedAnalysis/SpecialFunctions/README.md) | Bessel, Legendre, Hypergeometric | v0 — spec only, no code yet | 9 | not created yet |
+| [LaplaceMethod](MathWorld/LaplaceMethod/README.md) | ElementaryIntegrals, LaplaceAsymptotics, LargeDeviations | v5 — 2 of 3 subfields implemented | 15 | `MathWorld/LaplaceMethod/` |
+| [AsymptoticExpansions](MathWorld/AsymptoticExpansions/README.md) | TaylorRemainder, WatsonLemma, StirlingFormula, GammaAsymptotics | v4 — 3 of 4 subfields implemented | 10 | `MathWorld/AsymptoticExpansions/` |
+| [DifferentialEquations](MathWorld/DifferentialEquations/README.md) | ODESolving, SingularPerturbation, BoundaryLayer | v0 — spec only, no code yet | 9 | not created yet |
+| [SpecialFunctions](MathWorld/SpecialFunctions/README.md) | Bessel, Legendre, Hypergeometric | v0 — spec only, no code yet | 9 | not created yet |
 | [Probability&Statistics](Probability&Statistics/README.md) | ProbabilitySpace, LimitTheorems, StatisticalInference | v0 — spec only, no code yet | 10 | not created yet |
 
 Old item identifiers (`A1`–`A11`, `B1`–`B5`) are kept as-is for traceability and now live in the

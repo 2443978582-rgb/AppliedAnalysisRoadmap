@@ -3,7 +3,7 @@
 - Status: v0 — spec only, no code yet
 - Maintainer: human-only file. AI is read-only and must not modify anything in this directory
 - Parent area: [Probability & Statistics](../README.md)
-- Corresponding code: `AppliedAnalysis/Probability&Statistics/LimitTheorems/` (to be created on first implementation PR)
+- Corresponding code: `MathWorld/Probability&Statistics/LimitTheorems/` (to be created on first implementation PR)
 
 ---
 
@@ -38,7 +38,7 @@ The three classical limits, all stated for an i.i.d. sequence on a fixed probabi
 | Standardisation | divide by `Real.sqrt ((n : ℝ) * variance (X 0) μ)`, never by a symbolic `σ` |
 | Distributional convergence | pointwise convergence of `cdf` (see §5); no new weak-convergence structure |
 | Parameter of LT3 | `p : unitInterval`, so that `0 ≤ p ≤ 1` is carried by the type |
-| Namespace | `AppliedAnalysis.Laplace` |
+| Namespace | `MathWorld.Laplace` |
 
 ---
 
@@ -66,9 +66,9 @@ scratch.
 
 | # | Target | File | Main declarations | Difficulty |
 |---|--------|------|------------------|------------|
-| LT1 | Strong law of large numbers for i.i.d. integrable reals | `AppliedAnalysis/Probability&Statistics/LimitTheorems/StrongLaw.lean` | `strong_law_iid` | L3 |
-| LT2 | Central limit theorem for i.i.d. square-integrable reals | `AppliedAnalysis/Probability&Statistics/LimitTheorems/CentralLimit.lean` | `central_limit_iid` | L3 |
-| LT3 | de Moivre–Laplace: standardised binomial tends to `N (0, 1)` | `AppliedAnalysis/Probability&Statistics/LimitTheorems/BinomialApproximation.lean` | `binomial_cdf_tendsto_gaussian` | L4 |
+| LT1 | Strong law of large numbers for i.i.d. integrable reals | `MathWorld/Probability&Statistics/LimitTheorems/StrongLaw.lean` | `strong_law_iid` | L3 |
+| LT2 | Central limit theorem for i.i.d. square-integrable reals | `MathWorld/Probability&Statistics/LimitTheorems/CentralLimit.lean` | `central_limit_iid` | L3 |
+| LT3 | de Moivre–Laplace: standardised binomial tends to `N (0, 1)` | `MathWorld/Probability&Statistics/LimitTheorems/BinomialApproximation.lean` | `binomial_cdf_tendsto_gaussian` | L4 |
 
 > Authoritative signatures are in `Suggested.lean`; if the two disagree, `Suggested.lean` wins.
 

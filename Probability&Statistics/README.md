@@ -2,7 +2,7 @@
 
 - Status: v0 — spec only, no code yet (all three subfields)
 - Maintainer: human-only file. AI is read-only and must not modify anything in this directory
-- Corresponding code: `AppliedAnalysis/Probability&Statistics/` (to be created on first implementation PR)
+- Corresponding code: `MathWorld/Probability&Statistics/` (to be created on first implementation PR)
 
 Section 6 of the Applied Analysis classification («概率论与数理统计 / Probability & Statistics»):
 the measure-theoretic **probability space**, the **limit theorems** that turn independence into
@@ -12,9 +12,9 @@ asymptotics, and the **statistical inference** that consumes those limits.
 
 | Subfield | Status | Items | Code directory |
 |----------|--------|-------|----------------|
-| [ProbabilitySpace](ProbabilitySpace/README.md) | v0 — spec only | 3 | `AppliedAnalysis/Probability&Statistics/ProbabilitySpace/` |
-| [LimitTheorems](LimitTheorems/README.md) | v0 — spec only | 3 | `AppliedAnalysis/Probability&Statistics/LimitTheorems/` |
-| [StatisticalInference](StatisticalInference/README.md) | v0 — spec only | 4 | `AppliedAnalysis/Probability&Statistics/StatisticalInference/` |
+| [ProbabilitySpace](ProbabilitySpace/README.md) | v0 — spec only | 3 | `MathWorld/Probability&Statistics/ProbabilitySpace/` |
+| [LimitTheorems](LimitTheorems/README.md) | v0 — spec only | 3 | `MathWorld/Probability&Statistics/LimitTheorems/` |
+| [StatisticalInference](StatisticalInference/README.md) | v0 — spec only | 4 | `MathWorld/Probability&Statistics/StatisticalInference/` |
 
 ## Reading order
 
@@ -31,7 +31,7 @@ both — an estimator is judged by its bias (an expectation) and by its consiste
 
 | Item | Convention |
 |------|------------|
-| Namespace | `AppliedAnalysis.Laplace` (flat, shared with the other areas) |
+| Namespace | `MathWorld.Laplace` (flat, shared with the other areas) |
 | Sample space | `Ω` with `[MeasurableSpace Ω]`, `μ : Measure Ω` and `[IsProbabilityMeasure μ]` explicit |
 | Measurability | every random variable carries an explicit `Measurable X` (or `AEMeasurable X μ`) hypothesis |
 | Distribution | the law of `X` is always `Measure.map X μ`; no ad-hoc distribution structure |
@@ -46,11 +46,11 @@ both — an estimator is judged by its bias (an expectation) and by its consiste
 - [ ] no `sorry` / `admit` / `native_decide` / `set_option` / `maxHeartbeats`
 - [ ] `#print axioms` contains only `propext` `Classical.choice` `Quot.sound`
 - [ ] Mathlib and `.lake/` are unmodified
-- [ ] the import in the root file `AppliedAnalysis.lean` is updated and `lake build --iofail` passes
-- [ ] `../AppliedAnalysisReview/scripts/source-guard.sh AppliedAnalysis` passes
+- [ ] the import in the root file `MathWorld.lean` is updated and `lake build --iofail` passes
+- [ ] `../MathWorldReview/scripts/source-guard.sh MathWorld` passes
 - [ ] added ≤ 2000 lines, single file ≤ 1000 lines
 - [ ] declaration names, parameter order, and conclusions match the subfield `Suggested.lean` exactly
-- [ ] the code file lives in `AppliedAnalysis/Probability&Statistics/<Subfield>/`
+- [ ] the code file lives in `MathWorld/Probability&Statistics/<Subfield>/`
 
 ## References
 

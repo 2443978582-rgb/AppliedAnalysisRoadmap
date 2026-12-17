@@ -7,7 +7,7 @@
   - declaration names must match the table in `README.md` of this directory;
   - `sorry` is intentional: the file fixes the interface only;
   - when implementing, move the declarations into the file named in the file column of `README.md`
-    (under `AppliedAnalysis/Probability&Statistics/StatisticalInference/` in the code repository) and
+    (under `MathWorld/Probability&Statistics/StatisticalInference/` in the code repository) and
     never let this directory enter the build.
 -/
 import Mathlib.MeasureTheory.Function.ConvergenceInMeasure
@@ -22,7 +22,7 @@ noncomputable section
 open MeasureTheory Filter
 open scoped Topology ENNReal
 
-namespace AppliedAnalysis.Laplace
+namespace MathWorld.Laplace
 
 /-! ## SI1 Parameter estimation: bias and consistency -/
 
@@ -85,4 +85,4 @@ theorem posterior_apply_univ {Θ 𝓧 : Type*} [MeasurableSpace Θ] (π : Measur
     (hZ : 0 < ∫⁻ θ, f θ x ∂π) (hZt : ∫⁻ θ, f θ x ∂π ≠ ∞) :
     posterior π f x Set.univ = 1 := by sorry
 
-end AppliedAnalysis.Laplace
+end MathWorld.Laplace

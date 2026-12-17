@@ -3,7 +3,7 @@
 - Status: v0 — spec only, no code yet
 - Maintainer: human-only file. AI is read-only and must not modify anything in this directory
 - Parent area: [Probability & Statistics](../README.md)
-- Corresponding code: `AppliedAnalysis/Probability&Statistics/ProbabilitySpace/` (to be created on first implementation PR)
+- Corresponding code: `MathWorld/Probability&Statistics/ProbabilitySpace/` (to be created on first implementation PR)
 
 ---
 
@@ -36,7 +36,7 @@ The measure-theoretic vocabulary that the other two subfields consume:
 | Distribution function | `μ.cdf` from `ProbabilityTheory.cdf` (argument order: measure first) |
 | Expectation | `∫ ω, X ω ∂μ`, with `Integrable X μ` explicit |
 | Variance | `ProbabilityTheory.variance X μ`, with `MemLp X 2 μ` explicit |
-| Namespace | `AppliedAnalysis.Laplace` |
+| Namespace | `MathWorld.Laplace` |
 
 ---
 
@@ -60,9 +60,9 @@ implementation must derive it from `Measure.eq_of_cdf` plus `IsProbabilityMeasur
 
 | # | Target | File | Main declarations | Difficulty |
 |---|--------|------|------------------|------------|
-| PS1 | The law of a random variable is a probability measure | `AppliedAnalysis/Probability&Statistics/ProbabilitySpace/RandomVariable.lean` | `isProbabilityMeasure_map` | L1 |
-| PS2 | Distribution function: monotone, limits, determines the law | `AppliedAnalysis/Probability&Statistics/ProbabilitySpace/DistributionFunction.lean` | `cdf_monotone`, `tendsto_cdf_atBot`, `tendsto_cdf_atTop`, `measure_eq_of_cdf` | L2 |
-| PS3 | Expectation and variance identities | `AppliedAnalysis/Probability&Statistics/ProbabilitySpace/Moment.lean` | `variance_eq_integral_sub_sq`, `variance_eq_integral_sq_sub_sq`, `variance_nonneg` | L3 |
+| PS1 | The law of a random variable is a probability measure | `MathWorld/Probability&Statistics/ProbabilitySpace/RandomVariable.lean` | `isProbabilityMeasure_map` | L1 |
+| PS2 | Distribution function: monotone, limits, determines the law | `MathWorld/Probability&Statistics/ProbabilitySpace/DistributionFunction.lean` | `cdf_monotone`, `tendsto_cdf_atBot`, `tendsto_cdf_atTop`, `measure_eq_of_cdf` | L2 |
+| PS3 | Expectation and variance identities | `MathWorld/Probability&Statistics/ProbabilitySpace/Moment.lean` | `variance_eq_integral_sub_sq`, `variance_eq_integral_sq_sub_sq`, `variance_nonneg` | L3 |
 
 > Authoritative signatures are in `Suggested.lean`; if the two disagree, `Suggested.lean` wins.
 

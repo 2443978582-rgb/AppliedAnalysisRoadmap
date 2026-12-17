@@ -7,7 +7,7 @@
   - declaration names must match the table in `README.md` of this directory;
   - `sorry` is intentional: the file fixes the interface only;
   - when implementing, move the declarations into the file named in the file column of `README.md`
-    (under `AppliedAnalysis/Probability&Statistics/LimitTheorems/` in the code repository) and never
+    (under `MathWorld/Probability&Statistics/LimitTheorems/` in the code repository) and never
     let this directory enter the build.
 -/
 import Mathlib.Probability.StrongLaw
@@ -23,7 +23,7 @@ noncomputable section
 open MeasureTheory Filter
 open scoped Topology ENNReal unitInterval
 
-namespace AppliedAnalysis.Laplace
+namespace MathWorld.Laplace
 
 /-! ## LT1 Strong law of large numbers -/
 
@@ -53,4 +53,4 @@ theorem binomial_cdf_tendsto_gaussian (p : unitInterval) (hp0 : p ≠ 0) (hp1 : 
         / Real.sqrt ((n : ℝ) * (p : ℝ) * (1 - (p : ℝ))))).cdf x) atTop
       (𝓝 ((gaussianReal 0 1).cdf x)) := by sorry
 
-end AppliedAnalysis.Laplace
+end MathWorld.Laplace

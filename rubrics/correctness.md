@@ -49,5 +49,5 @@ Check each item below in order; any failure means BLOCK.
 
 ## C7 Naming and scope
 
-- Are all public declarations inside the `AppliedAnalysis.Laplace` namespace?
+- Are all public declarations inside the `MathWorld.Laplace` namespace?
 - Are helper lemmas `private`; do `private` names leak into the public API?
