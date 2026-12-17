@@ -2,7 +2,7 @@
 
 - Status: v5 — 2 of 3 subfields implemented (`ElementaryIntegrals`, `LaplaceAsymptotics`), `LargeDeviations` spec only
 - Maintainer: human-only file. AI is read-only and must not modify anything in this directory
-- Corresponding code: `MathWorld/LaplaceMethod/` in the `MathWorld-Code` repository
+- Corresponding code: `AppliedAnalysis/LaplaceMethod/` in the `MathWorld-Code` repository
 
 This area is the first branch of the Applied Analysis classification. It holds everything that is
 obtained by **Laplace-type asymptotics of exponential integrals**, from the elementary integrals up
@@ -15,8 +15,8 @@ material is organized by theorem group (the file column of the subfield checklis
 
 | Subfield | Status | Items | Code directory |
 |----------|--------|-------|----------------|
-| [ElementaryIntegrals](ElementaryIntegrals/README.md) | v2 — A4, A11 implemented; EI1, EI2 spec only | 4 | `MathWorld/LaplaceMethod/ElementaryIntegrals/` |
-| [LaplaceAsymptotics](LaplaceAsymptotics/README.md) | v4 — implemented | 8 | `MathWorld/LaplaceMethod/LaplaceAsymptotics/` |
+| [ElementaryIntegrals](ElementaryIntegrals/README.md) | v2 — A4, A11 implemented; EI1, EI2 spec only | 4 | `AppliedAnalysis/LaplaceMethod/ElementaryIntegrals/` |
+| [LaplaceAsymptotics](LaplaceAsymptotics/README.md) | v4 — implemented | 8 | `AppliedAnalysis/LaplaceMethod/LaplaceAsymptotics/` |
 | [LargeDeviations](LargeDeviations/README.md) | v0 — spec only, no code yet | 3 | not created yet |
 
 ## Reading order
@@ -52,7 +52,7 @@ two-sided squeezing**; citing an unformalized textbook asymptotic expansion is n
 - [ ] `../../MathWorldReview/scripts/source-guard.sh MathWorld` passes
 - [ ] added ≤ 2000 lines, single file ≤ 1000 lines
 - [ ] declaration names, parameter order, and conclusions match the subfield `Suggested.lean` exactly
-- [ ] the code file lives in the subfield directory named in the checklist (`MathWorld/LaplaceMethod/<Subfield>/`)
+- [ ] the code file lives in the subfield directory named in the checklist (`AppliedAnalysis/LaplaceMethod/<Subfield>/`)
 
 ## References
 

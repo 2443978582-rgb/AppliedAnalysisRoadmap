@@ -3,7 +3,7 @@
 - Status: v2 — A4 and A11 implemented; EI1, EI2 spec only
 - Maintainer: human-only file. AI is read-only and must not modify anything in this directory
 - Parent area: [Laplace Method](../README.md)
-- Corresponding code: `MathWorld/LaplaceMethod/ElementaryIntegrals/` in `MathWorld-Code`
+- Corresponding code: `AppliedAnalysis/LaplaceMethod/ElementaryIntegrals/` in `MathWorld-Code`
 
 ---
 
@@ -53,10 +53,10 @@ exponential integral function `E₁` and its large-argument asymptotics.
 
 | # | Target | File | Main declarations | Difficulty |
 |---|--------|------|------------------|------------|
-| A4 | The elementary exponential integral `∫₀^R e^{-st}` | `MathWorld/LaplaceMethod/ElementaryIntegrals/Exponential.lean` | `integral_exp_neg_mul` | L2 |
-| A11 | The power integral `∫₀^∞ tⁿ e^{-st} = n!/s^{n+1}` | `MathWorld/LaplaceMethod/ElementaryIntegrals/Power.lean` | `integral_pow_mul_exp` | L2 |
-| EI1 | `E₁` is defined and integrable on `Ioi x` for `x > 0` | `MathWorld/LaplaceMethod/ElementaryIntegrals/ExponentialIntegral.lean` | `expIntegralE1` `expIntegralE1_integrableOn` | L3 |
-| EI2 | Asymptotics of `E₁`: `E₁ x ~ e^{-x}/x` | `MathWorld/LaplaceMethod/ElementaryIntegrals/ExponentialIntegral.lean` | `expIntegralE1_asymptotic` | L4 |
+| A4 | The elementary exponential integral `∫₀^R e^{-st}` | `AppliedAnalysis/LaplaceMethod/ElementaryIntegrals/Exponential.lean` | `integral_exp_neg_mul` | L2 |
+| A11 | The power integral `∫₀^∞ tⁿ e^{-st} = n!/s^{n+1}` | `AppliedAnalysis/LaplaceMethod/ElementaryIntegrals/Power.lean` | `integral_pow_mul_exp` | L2 |
+| EI1 | `E₁` is defined and integrable on `Ioi x` for `x > 0` | `AppliedAnalysis/LaplaceMethod/ElementaryIntegrals/ExponentialIntegral.lean` | `expIntegralE1` `expIntegralE1_integrableOn` | L3 |
+| EI2 | Asymptotics of `E₁`: `E₁ x ~ e^{-x}/x` | `AppliedAnalysis/LaplaceMethod/ElementaryIntegrals/ExponentialIntegral.lean` | `expIntegralE1_asymptotic` | L4 |
 
 > A4 and A11 used to be one row (A4) spanning `Exponential.lean` and `Power.lean`. That violated the
 > one-item-one-file rule of `CONTRIBUTING.md`; the row was split, the code is unchanged and both

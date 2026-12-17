@@ -3,7 +3,7 @@
 - Status: v0 — spec only, no code yet
 - Maintainer: human-only file. AI is read-only and must not modify anything in this directory
 - Parent area: [Differential Equations](../README.md)
-- Corresponding code: `MathWorld/DifferentialEquations/ODESolving/` (to be created on first implementation PR)
+- Corresponding code: `AppliedAnalysis/DifferentialEquations/ODESolving/` (to be created on first implementation PR)
 
 ---
 
@@ -56,9 +56,9 @@ mentioned in the implementation PR.
 
 | # | Target | File | Main declarations | Difficulty |
 |---|--------|------|------------------|------------|
-| ODE1 | Uniqueness for the linear first-order IVP | `MathWorld/DifferentialEquations/ODESolving/Uniqueness.lean` | `linear_ode_unique` | L4 |
-| ODE2 | Explicit integrating-factor solution | `MathWorld/DifferentialEquations/ODESolving/IntegratingFactor.lean` | `linear_ode_solution` | L3 |
-| ODE3 | Independence of two exponentials (`r₁ ≠ r₂`) | `MathWorld/DifferentialEquations/ODESolving/Independence.lean` | `exp_independent` | L2 |
+| ODE1 | Uniqueness for the linear first-order IVP | `AppliedAnalysis/DifferentialEquations/ODESolving/Uniqueness.lean` | `linear_ode_unique` | L4 |
+| ODE2 | Explicit integrating-factor solution | `AppliedAnalysis/DifferentialEquations/ODESolving/IntegratingFactor.lean` | `linear_ode_solution` | L3 |
+| ODE3 | Independence of two exponentials (`r₁ ≠ r₂`) | `AppliedAnalysis/DifferentialEquations/ODESolving/Independence.lean` | `exp_independent` | L2 |
 
 > Authoritative signatures are in `Suggested.lean`; if the two disagree, `Suggested.lean` wins.
 

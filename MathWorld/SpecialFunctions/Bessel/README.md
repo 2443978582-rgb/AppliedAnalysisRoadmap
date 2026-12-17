@@ -3,7 +3,7 @@
 - Status: v0 — spec only, no code yet
 - Maintainer: human-only file. AI is read-only and must not modify anything in this directory
 - Parent area: [Special Functions](../README.md)
-- Corresponding code: `MathWorld/SpecialFunctions/Bessel/` (to be created on first implementation PR)
+- Corresponding code: `AppliedAnalysis/SpecialFunctions/Bessel/` (to be created on first implementation PR)
 
 ---
 
@@ -68,9 +68,9 @@ lemma to cite.
 
 | # | Target | File | Main declarations | Difficulty |
 |---|--------|------|------------------|------------|
-| BES1 | Series definition and convergence | `MathWorld/SpecialFunctions/Bessel/BesselJ.lean` | `besselJ` `besselJ_summable` | L3 |
-| BES2 | Bessel's equation for integer order | `MathWorld/SpecialFunctions/Bessel/BesselODE.lean` | `besselJ_ode` | L4 |
-| BES3 | Large-argument asymptotics of `J_0` | `MathWorld/SpecialFunctions/Bessel/BesselAsymptotic.lean` | `besselJ_zero_asymptotic` | L5 |
+| BES1 | Series definition and convergence | `AppliedAnalysis/SpecialFunctions/Bessel/BesselJ.lean` | `besselJ` `besselJ_summable` | L3 |
+| BES2 | Bessel's equation for integer order | `AppliedAnalysis/SpecialFunctions/Bessel/BesselODE.lean` | `besselJ_ode` | L4 |
+| BES3 | Large-argument asymptotics of `J_0` | `AppliedAnalysis/SpecialFunctions/Bessel/BesselAsymptotic.lean` | `besselJ_zero_asymptotic` | L5 |
 
 > Authoritative signatures are in `Suggested.lean`; if the two disagree, `Suggested.lean` wins.
 

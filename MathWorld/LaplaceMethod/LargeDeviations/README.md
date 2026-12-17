@@ -3,7 +3,7 @@
 - Status: v0 — spec only, no code yet
 - Maintainer: human-only file. AI is read-only and must not modify anything in this directory
 - Parent area: [Laplace Method](../README.md)
-- Corresponding code: `MathWorld/LaplaceMethod/LargeDeviations/` (to be created on first implementation PR)
+- Corresponding code: `AppliedAnalysis/LaplaceMethod/LargeDeviations/` (to be created on first implementation PR)
 
 ---
 
@@ -67,9 +67,9 @@ rateFunction μ a       = ⨆ θ : ℝ, (θ * a - Real.log (laplaceFunctional μ
 
 | # | Target | File | Main declarations | Difficulty |
 |---|--------|------|------------------|------------|
-| LD1 | Laplace functional and its logarithmic convexity | `MathWorld/LaplaceMethod/LargeDeviations/LaplaceFunctional.lean` | `laplaceFunctional` `laplaceFunctional_pos` `laplaceFunctional_log_convex` | L3 |
-| LD2 | Chernoff/Cramér upper bound | `MathWorld/LaplaceMethod/LargeDeviations/Chernoff.lean` | `chernoff_bound` | L3 |
-| LD3 | Rate function: nonnegativity and convexity | `MathWorld/LaplaceMethod/LargeDeviations/RateFunction.lean` | `rateFunction` `rateFunction_nonneg` `rateFunction_convex` | L4 |
+| LD1 | Laplace functional and its logarithmic convexity | `AppliedAnalysis/LaplaceMethod/LargeDeviations/LaplaceFunctional.lean` | `laplaceFunctional` `laplaceFunctional_pos` `laplaceFunctional_log_convex` | L3 |
+| LD2 | Chernoff/Cramér upper bound | `AppliedAnalysis/LaplaceMethod/LargeDeviations/Chernoff.lean` | `chernoff_bound` | L3 |
+| LD3 | Rate function: nonnegativity and convexity | `AppliedAnalysis/LaplaceMethod/LargeDeviations/RateFunction.lean` | `rateFunction` `rateFunction_nonneg` `rateFunction_convex` | L4 |
 
 > Authoritative signatures are in `Suggested.lean`; if the two disagree, `Suggested.lean` wins.
 

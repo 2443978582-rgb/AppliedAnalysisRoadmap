@@ -2,7 +2,7 @@
 
 - Status: v0 — spec only, no code yet (all three subfields)
 - Maintainer: human-only file. AI is read-only and must not modify anything in this directory
-- Corresponding code: `MathWorld/DifferentialEquations/` (to be created on first implementation PR)
+- Corresponding code: `AppliedAnalysis/DifferentialEquations/` (to be created on first implementation PR)
 
 Third branch of the Applied Analysis classification: ordinary differential equations, their
 **singular perturbations**, and the **boundary-layer analysis** that resolves them.
@@ -11,9 +11,9 @@ Third branch of the Applied Analysis classification: ordinary differential equat
 
 | Subfield | Status | Items | Code directory |
 |----------|--------|-------|----------------|
-| [ODESolving](ODESolving/README.md) | v0 — spec only | 3 | `MathWorld/DifferentialEquations/ODESolving/` |
-| [SingularPerturbation](SingularPerturbation/README.md) | v0 — spec only | 3 | `MathWorld/DifferentialEquations/SingularPerturbation/` |
-| [BoundaryLayer](BoundaryLayer/README.md) | v0 — spec only | 3 | `MathWorld/DifferentialEquations/BoundaryLayer/` |
+| [ODESolving](ODESolving/README.md) | v0 — spec only | 3 | `AppliedAnalysis/DifferentialEquations/ODESolving/` |
+| [SingularPerturbation](SingularPerturbation/README.md) | v0 — spec only | 3 | `AppliedAnalysis/DifferentialEquations/SingularPerturbation/` |
+| [BoundaryLayer](BoundaryLayer/README.md) | v0 — spec only | 3 | `AppliedAnalysis/DifferentialEquations/BoundaryLayer/` |
 
 ## Reading order
 
@@ -46,7 +46,7 @@ re-uses that same model problem and turns the limits into quantitative layer est
 - [ ] `../../MathWorldReview/scripts/source-guard.sh MathWorld` passes
 - [ ] added ≤ 2000 lines, single file ≤ 1000 lines
 - [ ] declaration names, parameter order, and conclusions match the subfield `Suggested.lean` exactly
-- [ ] the code file lives in `MathWorld/DifferentialEquations/<Subfield>/`
+- [ ] the code file lives in `AppliedAnalysis/DifferentialEquations/<Subfield>/`
 
 ## References
 

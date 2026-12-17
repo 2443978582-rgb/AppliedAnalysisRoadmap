@@ -3,7 +3,7 @@
 - Status: v0 — spec only, no code yet
 - Maintainer: human-only file. AI is read-only and must not modify anything in this directory
 - Parent area: [Probability & Statistics](../README.md)
-- Corresponding code: `MathWorld/ProbabilityStatistics/ProbabilitySpace/` (to be created on first implementation PR)
+- Corresponding code: `AppliedAnalysis/ProbabilityStatistics/ProbabilitySpace/` (to be created on first implementation PR)
 
 ---
 
@@ -60,9 +60,9 @@ implementation must derive it from `Measure.eq_of_cdf` plus `IsProbabilityMeasur
 
 | # | Target | File | Main declarations | Difficulty |
 |---|--------|------|------------------|------------|
-| PS1 | The law of a random variable is a probability measure | `MathWorld/ProbabilityStatistics/ProbabilitySpace/RandomVariable.lean` | `isProbabilityMeasure_map` | L1 |
-| PS2 | Distribution function: monotone, limits, determines the law | `MathWorld/ProbabilityStatistics/ProbabilitySpace/DistributionFunction.lean` | `cdf_monotone`, `tendsto_cdf_atBot`, `tendsto_cdf_atTop`, `measure_eq_of_cdf` | L2 |
-| PS3 | Expectation and variance identities | `MathWorld/ProbabilityStatistics/ProbabilitySpace/Moment.lean` | `variance_eq_integral_sub_sq`, `variance_eq_integral_sq_sub_sq`, `variance_nonneg` | L3 |
+| PS1 | The law of a random variable is a probability measure | `AppliedAnalysis/ProbabilityStatistics/ProbabilitySpace/RandomVariable.lean` | `isProbabilityMeasure_map` | L1 |
+| PS2 | Distribution function: monotone, limits, determines the law | `AppliedAnalysis/ProbabilityStatistics/ProbabilitySpace/DistributionFunction.lean` | `cdf_monotone`, `tendsto_cdf_atBot`, `tendsto_cdf_atTop`, `measure_eq_of_cdf` | L2 |
+| PS3 | Expectation and variance identities | `AppliedAnalysis/ProbabilityStatistics/ProbabilitySpace/Moment.lean` | `variance_eq_integral_sub_sq`, `variance_eq_integral_sq_sub_sq`, `variance_nonneg` | L3 |
 
 > Authoritative signatures are in `Suggested.lean`; if the two disagree, `Suggested.lean` wins.
 

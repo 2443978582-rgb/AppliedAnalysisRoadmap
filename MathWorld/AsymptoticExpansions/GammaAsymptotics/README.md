@@ -3,7 +3,7 @@
 - Status: v0 — spec only, no code yet
 - Maintainer: human-only file. AI is read-only and must not modify anything in this directory
 - Parent area: [Asymptotic Expansions](../README.md)
-- Corresponding code: `MathWorld/AsymptoticExpansions/GammaAsymptotics/` (to be created on first implementation PR)
+- Corresponding code: `AppliedAnalysis/AsymptoticExpansions/GammaAsymptotics/` (to be created on first implementation PR)
 
 ---
 
@@ -58,9 +58,9 @@ the real-variable Stirling statement; if yes, GA1 becomes a citation item (as wi
 
 | # | Target | File | Main declarations | Difficulty |
 |---|--------|------|------------------|------------|
-| GA1 | Stirling's formula for `Γ` | `MathWorld/AsymptoticExpansions/GammaAsymptotics/StirlingGamma.lean` | `gamma_stirling_equivalent` | L4 |
-| GA2 | Logarithmic form with `O(1/x)` error | `MathWorld/AsymptoticExpansions/GammaAsymptotics/LogGamma.lean` | `log_gamma_asymptotic` | L4 |
-| GA3 | Ratio asymptotics `Γ(x+a)/Γ(x+b)` | `MathWorld/AsymptoticExpansions/GammaAsymptotics/Ratio.lean` | `gamma_ratio_asymptotic` | L3 |
+| GA1 | Stirling's formula for `Γ` | `AppliedAnalysis/AsymptoticExpansions/GammaAsymptotics/StirlingGamma.lean` | `gamma_stirling_equivalent` | L4 |
+| GA2 | Logarithmic form with `O(1/x)` error | `AppliedAnalysis/AsymptoticExpansions/GammaAsymptotics/LogGamma.lean` | `log_gamma_asymptotic` | L4 |
+| GA3 | Ratio asymptotics `Γ(x+a)/Γ(x+b)` | `AppliedAnalysis/AsymptoticExpansions/GammaAsymptotics/Ratio.lean` | `gamma_ratio_asymptotic` | L3 |
 
 > Authoritative signatures are in `Suggested.lean`; if the two disagree, `Suggested.lean` wins.
 

@@ -2,9 +2,9 @@
 
 - Status: v0 — spec only, no code yet (all three subfields)
 - Maintainer: human-only file. AI is read-only and must not modify anything in this directory
-- Corresponding code: `MathWorld/ProbabilityStatistics/` (to be created on first implementation PR)
+- Corresponding code: `AppliedAnalysis/ProbabilityStatistics/` (to be created on first implementation PR)
 - Directory mapping: this roadmap directory is `Probability&Statistics`; the code directory is
-  `MathWorld/ProbabilityStatistics/`, because `&` is not a legal Lean module name and cannot appear in
+  `AppliedAnalysis/ProbabilityStatistics/`, because `&` is not a legal Lean module name and cannot appear in
   an `import` line
 
 Section 6 of the Applied Analysis classification («概率论与数理统计 / Probability & Statistics»):
@@ -15,9 +15,9 @@ asymptotics, and the **statistical inference** that consumes those limits.
 
 | Subfield | Status | Items | Code directory |
 |----------|--------|-------|----------------|
-| [ProbabilitySpace](ProbabilitySpace/README.md) | v0 — spec only | 3 | `MathWorld/ProbabilityStatistics/ProbabilitySpace/` |
-| [LimitTheorems](LimitTheorems/README.md) | v0 — spec only | 3 | `MathWorld/ProbabilityStatistics/LimitTheorems/` |
-| [StatisticalInference](StatisticalInference/README.md) | v0 — spec only | 4 | `MathWorld/ProbabilityStatistics/StatisticalInference/` |
+| [ProbabilitySpace](ProbabilitySpace/README.md) | v0 — spec only | 3 | `AppliedAnalysis/ProbabilityStatistics/ProbabilitySpace/` |
+| [LimitTheorems](LimitTheorems/README.md) | v0 — spec only | 3 | `AppliedAnalysis/ProbabilityStatistics/LimitTheorems/` |
+| [StatisticalInference](StatisticalInference/README.md) | v0 — spec only | 4 | `AppliedAnalysis/ProbabilityStatistics/StatisticalInference/` |
 
 ## Reading order
 
@@ -53,7 +53,7 @@ both — an estimator is judged by its bias (an expectation) and by its consiste
 - [ ] `../MathWorldReview/scripts/source-guard.sh MathWorld` passes
 - [ ] added ≤ 2000 lines, single file ≤ 1000 lines
 - [ ] declaration names, parameter order, and conclusions match the subfield `Suggested.lean` exactly
-- [ ] the code file lives in `MathWorld/ProbabilityStatistics/<Subfield>/`
+- [ ] the code file lives in `AppliedAnalysis/ProbabilityStatistics/<Subfield>/`
 
 ## References
 

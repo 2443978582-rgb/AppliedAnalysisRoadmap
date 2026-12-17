@@ -3,7 +3,7 @@
 - Status: v0 — spec only, no code yet
 - Maintainer: human-only file. AI is read-only and must not modify anything in this directory
 - Parent area: [Special Functions](../README.md)
-- Corresponding code: `MathWorld/SpecialFunctions/Hypergeometric/` (to be created on first implementation PR)
+- Corresponding code: `AppliedAnalysis/SpecialFunctions/Hypergeometric/` (to be created on first implementation PR)
 
 ---
 
@@ -74,9 +74,9 @@ Mathlib has **no** Euler integral representation and **no** Gauss summation for
 
 | # | Target | File | Main declarations | Difficulty |
 |---|--------|------|------------------|------------|
-| HGF1 | Real power-series form | `MathWorld/SpecialFunctions/Hypergeometric/RealSeries.lean` | `real_ordinaryHypergeometric_eq_tsum` | L2 |
-| HGF2 | Euler integral representation | `MathWorld/SpecialFunctions/Hypergeometric/EulerIntegral.lean` | `ordinaryHypergeometric_euler_integral` | L5 |
-| HGF3 | Gauss summation at `x = 1` | `MathWorld/SpecialFunctions/Hypergeometric/GaussSummation.lean` | `ordinaryHypergeometric_gauss` | L5 |
+| HGF1 | Real power-series form | `AppliedAnalysis/SpecialFunctions/Hypergeometric/RealSeries.lean` | `real_ordinaryHypergeometric_eq_tsum` | L2 |
+| HGF2 | Euler integral representation | `AppliedAnalysis/SpecialFunctions/Hypergeometric/EulerIntegral.lean` | `ordinaryHypergeometric_euler_integral` | L5 |
+| HGF3 | Gauss summation at `x = 1` | `AppliedAnalysis/SpecialFunctions/Hypergeometric/GaussSummation.lean` | `ordinaryHypergeometric_gauss` | L5 |
 
 > Authoritative signatures are in `Suggested.lean`; if the two disagree, `Suggested.lean` wins.
 

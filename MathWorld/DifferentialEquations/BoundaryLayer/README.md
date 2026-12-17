@@ -3,7 +3,7 @@
 - Status: v0 — spec only, no code yet
 - Maintainer: human-only file. AI is read-only and must not modify anything in this directory
 - Parent area: [Differential Equations](../README.md)
-- Corresponding code: `MathWorld/DifferentialEquations/BoundaryLayer/` (to be created on first implementation PR)
+- Corresponding code: `AppliedAnalysis/DifferentialEquations/BoundaryLayer/` (to be created on first implementation PR)
 
 ---
 
@@ -65,9 +65,9 @@ compositeSolution eps t = t - 1 + Real.exp (-(t / eps))
 
 | # | Target | File | Main declarations | Difficulty |
 |---|--------|------|------------------|------------|
-| BL1 | Pointwise layer bound | `MathWorld/DifferentialEquations/BoundaryLayer/LayerBound.lean` | `singularPerturbationSolution_layer_bound` | L3 |
-| BL2 | Derivative blow-up at the layer | `MathWorld/DifferentialEquations/BoundaryLayer/BlowUp.lean` | `singularPerturbationSolution_deriv_zero_tendsto` | L3 |
-| BL3 | Composite expansion error | `MathWorld/DifferentialEquations/BoundaryLayer/Composite.lean` | `singularPerturbationSolution_composite` | L4 |
+| BL1 | Pointwise layer bound | `AppliedAnalysis/DifferentialEquations/BoundaryLayer/LayerBound.lean` | `singularPerturbationSolution_layer_bound` | L3 |
+| BL2 | Derivative blow-up at the layer | `AppliedAnalysis/DifferentialEquations/BoundaryLayer/BlowUp.lean` | `singularPerturbationSolution_deriv_zero_tendsto` | L3 |
+| BL3 | Composite expansion error | `AppliedAnalysis/DifferentialEquations/BoundaryLayer/Composite.lean` | `singularPerturbationSolution_composite` | L4 |
 
 > Authoritative signatures are in `Suggested.lean`; if the two disagree, `Suggested.lean` wins.
 

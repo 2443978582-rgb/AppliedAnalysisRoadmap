@@ -3,7 +3,7 @@
 - Status: v0 (draft — no item implemented)
 - Maintainer: human-only file. AI is read-only and must not modify anything in this directory
 - Parent area: [<Area name>](../README.md)
-- Corresponding code: `MathWorld/<Area>/<Subfield>/` (to be created on first implementation PR)
+- Corresponding code: `AppliedAnalysis/<Area>/<Subfield>/` (to be created on first implementation PR)
 
 ---
 
@@ -48,7 +48,7 @@ If a target theorem already exists in Mathlib, say so here: **do not reprove it*
 
 | # | Target | File | Main declarations | Difficulty |
 |---|--------|------|-------------------|------------|
-| A1 | … | `MathWorld/<Area>/<Subfield>/Defs.lean` | `…` | L1 |
+| A1 | … | `AppliedAnalysis/<Area>/<Subfield>/Defs.lean` | `…` | L1 |
 
 > Authoritative signatures are in `Suggested.lean`; if the two disagree, `Suggested.lean` wins, and open a PR to fix this file.
 
@@ -75,7 +75,7 @@ If a target theorem already exists in Mathlib, say so here: **do not reprove it*
 - [ ] `../MathWorldReview/scripts/source-guard.sh MathWorld` passes
 - [ ] added ≤ 2000 lines, single file ≤ 1000
 - [ ] declaration names match `Suggested.lean` exactly
-- [ ] the code file lives in `MathWorld/<Area>/<Subfield>/`
+- [ ] the code file lives in `AppliedAnalysis/<Area>/<Subfield>/`
 
 ---
 

@@ -2,7 +2,7 @@
 
 - Status: v4 — `WatsonLemma`, `TaylorRemainder`, `StirlingFormula` implemented; `GammaAsymptotics` spec only
 - Maintainer: human-only file. AI is read-only and must not modify anything in this directory
-- Corresponding code: `MathWorld/AsymptoticExpansions/` in the `MathWorld-Code` repository
+- Corresponding code: `AppliedAnalysis/AsymptoticExpansions/` in the `MathWorld-Code` repository
 
 Second branch of the Applied Analysis classification: the **general machinery** that turns local
 information about a function into an asymptotic expansion (Taylor remainder, Watson's lemma) and the
@@ -12,9 +12,9 @@ standard expansions that come out of it (Stirling, Gamma).
 
 | Subfield | Status | Items | Code directory |
 |----------|--------|-------|----------------|
-| [TaylorRemainder](TaylorRemainder/README.md) | v4 — B4, B5 implemented; TR1 spec only | 3 | `MathWorld/AsymptoticExpansions/TaylorRemainder/` |
-| [WatsonLemma](WatsonLemma/README.md) | v4 — A5, B3 implemented | 2 | `MathWorld/AsymptoticExpansions/WatsonLemma/` |
-| [StirlingFormula](StirlingFormula/README.md) | v4 — A9, A10 implemented | 2 | `MathWorld/AsymptoticExpansions/StirlingFormula/` |
+| [TaylorRemainder](TaylorRemainder/README.md) | v4 — B4, B5 implemented; TR1 spec only | 3 | `AppliedAnalysis/AsymptoticExpansions/TaylorRemainder/` |
+| [WatsonLemma](WatsonLemma/README.md) | v4 — A5, B3 implemented | 2 | `AppliedAnalysis/AsymptoticExpansions/WatsonLemma/` |
+| [StirlingFormula](StirlingFormula/README.md) | v4 — A9, A10 implemented | 2 | `AppliedAnalysis/AsymptoticExpansions/StirlingFormula/` |
 | [GammaAsymptotics](GammaAsymptotics/README.md) | v0 — spec only, no code yet | 3 | not created yet |
 
 ## Reading order
@@ -48,7 +48,7 @@ only.
 - [ ] `../../MathWorldReview/scripts/source-guard.sh MathWorld` passes
 - [ ] added ≤ 2000 lines, single file ≤ 1000 lines
 - [ ] declaration names, parameter order, and conclusions match the subfield `Suggested.lean` exactly
-- [ ] the code file lives in `MathWorld/AsymptoticExpansions/<Subfield>/`
+- [ ] the code file lives in `AppliedAnalysis/AsymptoticExpansions/<Subfield>/`
 
 ## References
 

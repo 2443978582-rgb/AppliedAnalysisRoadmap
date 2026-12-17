@@ -26,7 +26,7 @@ Each row of the checklist must contain:
 |--------|-------------|
 | `#` | stable item id (`A1`, `B2`, …). Never renumber after implementation has started |
 | Target | one sentence, the mathematical statement — not the proof strategy |
-| File | exact path under `MathWorld/`, so one item never spans two files |
+| File | exact path under `AppliedAnalysis/`, so one item never spans two files |
 | Main declarations | the fully qualified names, matching `Suggested.lean` |
 | Difficulty | `L1`–`L5`, used only for planning |
 

@@ -3,7 +3,7 @@
 - Status: v4 — B4, B5 implemented; TR1 spec only
 - Maintainer: human-only file. AI is read-only and must not modify anything in this directory
 - Parent area: [Asymptotic Expansions](../README.md)
-- Corresponding code: `MathWorld/AsymptoticExpansions/TaylorRemainder/` in `MathWorld-Code`
+- Corresponding code: `AppliedAnalysis/AsymptoticExpansions/TaylorRemainder/` in `MathWorld-Code`
 
 ---
 
@@ -54,9 +54,9 @@ there, TR1 becomes a citation/re-export item (see `CONTRIBUTING.md` §6) and mus
 
 | # | Target | File | Main declarations | Difficulty |
 |---|--------|------|------------------|------------|
-| TR1 | Taylor's theorem with Lagrange remainder | `MathWorld/AsymptoticExpansions/TaylorRemainder/TaylorTheorem.lean` | `taylor_remainder_lagrange` | L2 |
-| B4 | Relative error at a boundary minimum | `MathWorld/AsymptoticExpansions/TaylorRemainder/BoundaryFirstOrder.lean` | `laplace_leading_boundary_remainder` | L4 |
-| B5 | Second-term asymptotics at a boundary minimum | `MathWorld/AsymptoticExpansions/TaylorRemainder/BoundarySecondOrder.lean` | `laplace_leading_boundary_second_order` | L5 |
+| TR1 | Taylor's theorem with Lagrange remainder | `AppliedAnalysis/AsymptoticExpansions/TaylorRemainder/TaylorTheorem.lean` | `taylor_remainder_lagrange` | L2 |
+| B4 | Relative error at a boundary minimum | `AppliedAnalysis/AsymptoticExpansions/TaylorRemainder/BoundaryFirstOrder.lean` | `laplace_leading_boundary_remainder` | L4 |
+| B5 | Second-term asymptotics at a boundary minimum | `AppliedAnalysis/AsymptoticExpansions/TaylorRemainder/BoundarySecondOrder.lean` | `laplace_leading_boundary_second_order` | L5 |
 
 > Authoritative signatures are in `Suggested.lean`; if the two disagree, `Suggested.lean` wins.
 

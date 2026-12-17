@@ -3,7 +3,7 @@
 - Status: v4 — A1–A3, A6–A8, B1, B2 implemented (8/8)
 - Maintainer: human-only file. AI is read-only and must not modify anything in this directory
 - Parent area: [Laplace Method](../README.md)
-- Corresponding code: `MathWorld/LaplaceMethod/LaplaceAsymptotics/` in `MathWorld-Code`
+- Corresponding code: `AppliedAnalysis/LaplaceMethod/LaplaceAsymptotics/` in `MathWorld-Code`
 
 ---
 
@@ -58,14 +58,14 @@ laplaceTrunc f s R = ∫₀^R e^{-s t} · f t dt        (truncated, always a pro
 
 | # | Target | File | Main declarations | Difficulty |
 |---|--------|------|------------------|------------|
-| A1 | Definition and basic values | `MathWorld/LaplaceMethod/LaplaceAsymptotics/Definition.lean` | `laplaceTrunc` `laplaceTrunc_zero` `laplaceTrunc_one` | L1 |
-| A2 | Linearity and monotonicity | `MathWorld/LaplaceMethod/LaplaceAsymptotics/Linearity.lean` | `laplaceTrunc_add` `laplaceTrunc_nonneg` `laplaceTrunc_mono` | L1 |
-| A3 | Uniform bound | `MathWorld/LaplaceMethod/LaplaceAsymptotics/Bound.lean` | `norm_laplaceTrunc_le` | L2 |
-| A6 | Interior minimum, leading term | `MathWorld/LaplaceMethod/LaplaceAsymptotics/Interior.lean` | `laplace_leading_interior` | L3 |
-| A7 | Boundary minimum, leading term | `MathWorld/LaplaceMethod/LaplaceAsymptotics/Boundary.lean` | `laplace_leading_boundary` | L3 |
-| A8 | Gaussian integral asymptotics | `MathWorld/LaplaceMethod/LaplaceAsymptotics/HalfLine.lean` | `integral_exp_neg_mul_sq` | L2 |
-| B1 | Convergence of the improper transform | `MathWorld/LaplaceMethod/LaplaceAsymptotics/Convergence.lean` | `laplaceTrunc_tendsto_integral` | L2 |
-| B2 | Continuity in the parameter | `MathWorld/LaplaceMethod/LaplaceAsymptotics/Continuity.lean` | `laplaceTrunc_continuousOn` | L2 |
+| A1 | Definition and basic values | `AppliedAnalysis/LaplaceMethod/LaplaceAsymptotics/Definition.lean` | `laplaceTrunc` `laplaceTrunc_zero` `laplaceTrunc_one` | L1 |
+| A2 | Linearity and monotonicity | `AppliedAnalysis/LaplaceMethod/LaplaceAsymptotics/Linearity.lean` | `laplaceTrunc_add` `laplaceTrunc_nonneg` `laplaceTrunc_mono` | L1 |
+| A3 | Uniform bound | `AppliedAnalysis/LaplaceMethod/LaplaceAsymptotics/Bound.lean` | `norm_laplaceTrunc_le` | L2 |
+| A6 | Interior minimum, leading term | `AppliedAnalysis/LaplaceMethod/LaplaceAsymptotics/Interior.lean` | `laplace_leading_interior` | L3 |
+| A7 | Boundary minimum, leading term | `AppliedAnalysis/LaplaceMethod/LaplaceAsymptotics/Boundary.lean` | `laplace_leading_boundary` | L3 |
+| A8 | Gaussian integral asymptotics | `AppliedAnalysis/LaplaceMethod/LaplaceAsymptotics/HalfLine.lean` | `integral_exp_neg_mul_sq` | L2 |
+| B1 | Convergence of the improper transform | `AppliedAnalysis/LaplaceMethod/LaplaceAsymptotics/Convergence.lean` | `laplaceTrunc_tendsto_integral` | L2 |
+| B2 | Continuity in the parameter | `AppliedAnalysis/LaplaceMethod/LaplaceAsymptotics/Continuity.lean` | `laplaceTrunc_continuousOn` | L2 |
 
 > Authoritative signatures are in `Suggested.lean`; if the two disagree, `Suggested.lean` wins.
 

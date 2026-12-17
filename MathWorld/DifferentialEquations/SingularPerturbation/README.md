@@ -3,7 +3,7 @@
 - Status: v0 — spec only, no code yet
 - Maintainer: human-only file. AI is read-only and must not modify anything in this directory
 - Parent area: [Differential Equations](../README.md)
-- Corresponding code: `MathWorld/DifferentialEquations/SingularPerturbation/` (to be created on first implementation PR)
+- Corresponding code: `AppliedAnalysis/DifferentialEquations/SingularPerturbation/` (to be created on first implementation PR)
 
 ---
 
@@ -66,9 +66,9 @@ limits of explicit expressions.
 
 | # | Target | File | Main declarations | Difficulty |
 |---|--------|------|------------------|------------|
-| SP1 | The explicit solution solves the BVP | `MathWorld/DifferentialEquations/SingularPerturbation/Solution.lean` | `singularPerturbationSolution` `singularPerturbationSolution_solves` | L3 |
-| SP2 | Outer limit away from the layer | `MathWorld/DifferentialEquations/SingularPerturbation/Outer.lean` | `singularPerturbationSolution_outer` | L3 |
-| SP3 | Inner limit in the stretched variable | `MathWorld/DifferentialEquations/SingularPerturbation/Inner.lean` | `singularPerturbationSolution_inner` | L3 |
+| SP1 | The explicit solution solves the BVP | `AppliedAnalysis/DifferentialEquations/SingularPerturbation/Solution.lean` | `singularPerturbationSolution` `singularPerturbationSolution_solves` | L3 |
+| SP2 | Outer limit away from the layer | `AppliedAnalysis/DifferentialEquations/SingularPerturbation/Outer.lean` | `singularPerturbationSolution_outer` | L3 |
+| SP3 | Inner limit in the stretched variable | `AppliedAnalysis/DifferentialEquations/SingularPerturbation/Inner.lean` | `singularPerturbationSolution_inner` | L3 |
 
 > Authoritative signatures are in `Suggested.lean`; if the two disagree, `Suggested.lean` wins.
 

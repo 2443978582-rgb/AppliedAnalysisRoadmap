@@ -3,7 +3,7 @@
 - Status: v0 — spec only, no code yet
 - Maintainer: human-only file. AI is read-only and must not modify anything in this directory
 - Parent area: [Special Functions](../README.md)
-- Corresponding code: `MathWorld/SpecialFunctions/Legendre/` (to be created on first implementation PR)
+- Corresponding code: `AppliedAnalysis/SpecialFunctions/Legendre/` (to be created on first implementation PR)
 
 ---
 
@@ -72,9 +72,9 @@ orthogonality must be proved by integration by parts `n` times (the standard arg
 
 | # | Target | File | Main declarations | Difficulty |
 |---|--------|------|------------------|------------|
-| LEG1 | Rodrigues definition and degree | `MathWorld/SpecialFunctions/Legendre/Rodrigues.lean` | `legendrePoly` `legendrePoly_natDegree` | L2 |
-| LEG2 | Orthogonality and norm | `MathWorld/SpecialFunctions/Legendre/Orthogonality.lean` | `legendrePoly_orthogonal` `legendrePoly_norm_sq` | L4 |
-| LEG3 | Legendre's equation | `MathWorld/SpecialFunctions/Legendre/LegendreODE.lean` | `legendrePoly_ode` | L3 |
+| LEG1 | Rodrigues definition and degree | `AppliedAnalysis/SpecialFunctions/Legendre/Rodrigues.lean` | `legendrePoly` `legendrePoly_natDegree` | L2 |
+| LEG2 | Orthogonality and norm | `AppliedAnalysis/SpecialFunctions/Legendre/Orthogonality.lean` | `legendrePoly_orthogonal` `legendrePoly_norm_sq` | L4 |
+| LEG3 | Legendre's equation | `AppliedAnalysis/SpecialFunctions/Legendre/LegendreODE.lean` | `legendrePoly_ode` | L3 |
 
 > Authoritative signatures are in `Suggested.lean`; if the two disagree, `Suggested.lean` wins.
 

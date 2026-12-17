@@ -3,7 +3,7 @@
 - Status: v4 — A9, A10 implemented (2/2)
 - Maintainer: human-only file. AI is read-only and must not modify anything in this directory
 - Parent area: [Asymptotic Expansions](../README.md)
-- Corresponding code: `MathWorld/AsymptoticExpansions/StirlingFormula/` in `MathWorld-Code`
+- Corresponding code: `AppliedAnalysis/AsymptoticExpansions/StirlingFormula/` in `MathWorld-Code`
 
 ---
 
@@ -56,8 +56,8 @@ PR must say so explicitly; the signature in `Suggested.lean` stays unchanged.
 
 | # | Target | File | Main declarations | Difficulty |
 |---|--------|------|------------------|------------|
-| A9 | Stirling's formula | `MathWorld/AsymptoticExpansions/StirlingFormula/Stirling.lean` | `stirling_equivalent` | L3 |
-| A10 | Asymptotics of the log factorial | `MathWorld/AsymptoticExpansions/StirlingFormula/LogFactorial.lean` | `log_factorial_asymptotic` | L2 |
+| A9 | Stirling's formula | `AppliedAnalysis/AsymptoticExpansions/StirlingFormula/Stirling.lean` | `stirling_equivalent` | L3 |
+| A10 | Asymptotics of the log factorial | `AppliedAnalysis/AsymptoticExpansions/StirlingFormula/LogFactorial.lean` | `log_factorial_asymptotic` | L2 |
 
 > Authoritative signatures are in `Suggested.lean`; if the two disagree, `Suggested.lean` wins.
 

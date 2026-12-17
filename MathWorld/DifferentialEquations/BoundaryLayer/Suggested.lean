@@ -7,7 +7,7 @@
   - declaration names must match the table in `README.md` of this directory;
   - `sorry` is intentional: the file fixes the interface only;
   - when implementing, move the declarations into the file named in the file column of `README.md`
-    (under `MathWorld/DifferentialEquations/BoundaryLayer/` in the code repository) and never
+    (under `AppliedAnalysis/DifferentialEquations/BoundaryLayer/` in the code repository) and never
     let this directory enter the build;
   - `singularPerturbationSolution` is **owned** by `SingularPerturbation`. It is repeated here only to
     keep these signatures self-contained: the implementation must import it, not redefine it.

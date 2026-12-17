@@ -3,7 +3,7 @@
 - Status: v4 — A5, B3 implemented (2/2)
 - Maintainer: human-only file. AI is read-only and must not modify anything in this directory
 - Parent area: [Asymptotic Expansions](../README.md)
-- Corresponding code: `MathWorld/AsymptoticExpansions/WatsonLemma/` in `MathWorld-Code`
+- Corresponding code: `AppliedAnalysis/AsymptoticExpansions/WatsonLemma/` in `MathWorld-Code`
 
 ---
 
@@ -54,8 +54,8 @@ it must not be weakened to "eventually".
 
 | # | Target | File | Main declarations | Difficulty |
 |---|--------|------|------------------|------------|
-| A5 | Watson's lemma, first order | `MathWorld/AsymptoticExpansions/WatsonLemma/FirstOrder.lean` | `watson_first_order` | L3 |
-| B3 | Watson's lemma, second order | `MathWorld/AsymptoticExpansions/WatsonLemma/SecondOrder.lean` | `watson_second_order` | L3 |
+| A5 | Watson's lemma, first order | `AppliedAnalysis/AsymptoticExpansions/WatsonLemma/FirstOrder.lean` | `watson_first_order` | L3 |
+| B3 | Watson's lemma, second order | `AppliedAnalysis/AsymptoticExpansions/WatsonLemma/SecondOrder.lean` | `watson_second_order` | L3 |
 
 > Authoritative signatures are in `Suggested.lean`; if the two disagree, `Suggested.lean` wins.
 

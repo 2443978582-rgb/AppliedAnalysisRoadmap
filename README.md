@@ -47,8 +47,8 @@ implemented later.
 
 | Area | Subfields | Status | Items | Code in |
 |------|-----------|--------|-------|---------|
-| [LaplaceMethod](MathWorld/LaplaceMethod/README.md) | ElementaryIntegrals, LaplaceAsymptotics, LargeDeviations | v5 — 2 of 3 subfields implemented | 15 | `MathWorld/LaplaceMethod/` |
-| [AsymptoticExpansions](MathWorld/AsymptoticExpansions/README.md) | TaylorRemainder, WatsonLemma, StirlingFormula, GammaAsymptotics | v4 — 3 of 4 subfields implemented | 10 | `MathWorld/AsymptoticExpansions/` |
+| [LaplaceMethod](MathWorld/LaplaceMethod/README.md) | ElementaryIntegrals, LaplaceAsymptotics, LargeDeviations | v5 — 2 of 3 subfields implemented | 15 | `AppliedAnalysis/LaplaceMethod/` |
+| [AsymptoticExpansions](MathWorld/AsymptoticExpansions/README.md) | TaylorRemainder, WatsonLemma, StirlingFormula, GammaAsymptotics | v4 — 3 of 4 subfields implemented | 10 | `AppliedAnalysis/AsymptoticExpansions/` |
 | [DifferentialEquations](MathWorld/DifferentialEquations/README.md) | ODESolving, SingularPerturbation, BoundaryLayer | v0 — spec only, no code yet | 9 | not created yet |
 | [SpecialFunctions](MathWorld/SpecialFunctions/README.md) | Bessel, Legendre, Hypergeometric | v0 — spec only, no code yet | 9 | not created yet |
 | [Probability&Statistics](Probability&Statistics/README.md) | ProbabilitySpace, LimitTheorems, StatisticalInference | v0 — spec only, no code yet | 10 | not created yet |

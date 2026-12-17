@@ -2,7 +2,7 @@
 
 - Status: v0 — spec only, no code yet (all three subfields)
 - Maintainer: human-only file. AI is read-only and must not modify anything in this directory
-- Corresponding code: `MathWorld/SpecialFunctions/` (to be created on first implementation PR)
+- Corresponding code: `AppliedAnalysis/SpecialFunctions/` (to be created on first implementation PR)
 
 Fourth branch of the Applied Analysis classification: the classical special functions that the
 asymptotic methods of the other three areas are applied to.
@@ -11,9 +11,9 @@ asymptotic methods of the other three areas are applied to.
 
 | Subfield | Status | Items | Code directory |
 |----------|--------|-------|----------------|
-| [Bessel](Bessel/README.md) | v0 — spec only | 3 | `MathWorld/SpecialFunctions/Bessel/` |
-| [Legendre](Legendre/README.md) | v0 — spec only | 3 | `MathWorld/SpecialFunctions/Legendre/` |
-| [Hypergeometric](Hypergeometric/README.md) | v0 — spec only | 3 | `MathWorld/SpecialFunctions/Hypergeometric/` |
+| [Bessel](Bessel/README.md) | v0 — spec only | 3 | `AppliedAnalysis/SpecialFunctions/Bessel/` |
+| [Legendre](Legendre/README.md) | v0 — spec only | 3 | `AppliedAnalysis/SpecialFunctions/Legendre/` |
+| [Hypergeometric](Hypergeometric/README.md) | v0 — spec only | 3 | `AppliedAnalysis/SpecialFunctions/Hypergeometric/` |
 
 ## Reading order
 
@@ -56,7 +56,7 @@ allowed for imports.
 - [ ] `../../MathWorldReview/scripts/source-guard.sh MathWorld` passes
 - [ ] added ≤ 2000 lines, single file ≤ 1000 lines
 - [ ] declaration names, parameter order, and conclusions match the subfield `Suggested.lean` exactly
-- [ ] the code file lives in `MathWorld/SpecialFunctions/<Subfield>/`
+- [ ] the code file lives in `AppliedAnalysis/SpecialFunctions/<Subfield>/`
 
 ## References
 

@@ -7,7 +7,7 @@
   - declaration names must match the table in `README.md` of this directory;
   - `sorry` is intentional: the file fixes the interface only;
   - when implementing, move the declarations into the file named in the file column of `README.md`
-    (under `MathWorld/AsymptoticExpansions/StirlingFormula/` in the code repository) and never
+    (under `AppliedAnalysis/AsymptoticExpansions/StirlingFormula/` in the code repository) and never
     let this directory enter the build.
 -/
 import Mathlib.Analysis.SpecialFunctions.Stirling
