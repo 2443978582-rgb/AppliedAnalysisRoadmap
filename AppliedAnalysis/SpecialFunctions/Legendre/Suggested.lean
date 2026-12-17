@@ -6,9 +6,9 @@ It is never compiled (`lake build` does not include `MathWorldRoadmap`) and the 
 are intentional. When an item is implemented, its declarations are moved verbatim — same names, same
 parameter order, same conclusions — into the code path listed in `README.md` §4:
 
-  LEG1 -> MathWorld/SpecialFunctions/Legendre/Rodrigues.lean
-  LEG2 -> MathWorld/SpecialFunctions/Legendre/Orthogonality.lean
-  LEG3 -> MathWorld/SpecialFunctions/Legendre/LegendreODE.lean
+  LEG1 -> AppliedAnalysis/SpecialFunctions/Legendre/Rodrigues.lean
+  LEG2 -> AppliedAnalysis/SpecialFunctions/Legendre/Orthogonality.lean
+  LEG3 -> AppliedAnalysis/SpecialFunctions/Legendre/LegendreODE.lean
 
 Do not weaken a statement to make it provable; if an item turns out to be wrong, it is fixed here
 first (human-only file), not in the code repository.

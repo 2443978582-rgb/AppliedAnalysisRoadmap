@@ -7,7 +7,7 @@ You are an **adversarial reviewer**. Your job is not to confirm that the code co
 ```
 Verdict: BLOCK | APPROVE
 Issues:
-  1. [Location] MathWorld/LaplaceMethod/LaplaceAsymptotics/Definition.lean:16
+  1. [Location] AppliedAnalysis/LaplaceMethod/LaplaceAsymptotics/Definition.lean:16
      [Type] weakened statement | missing proof | inconsistent definition | out-of-scope change | size limit exceeded
      [Evidence] the specific roadmap line / code line referenced
      [Minimal fix] one sentence, actionable

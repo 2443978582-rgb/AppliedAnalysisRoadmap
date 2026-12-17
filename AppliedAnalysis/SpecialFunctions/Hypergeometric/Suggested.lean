@@ -6,9 +6,9 @@ It is never compiled (`lake build` does not include `MathWorldRoadmap`) and the 
 are intentional. When an item is implemented, its declarations are moved verbatim — same names, same
 parameter order, same conclusions — into the code path listed in `README.md` §4:
 
-  HGF1 -> MathWorld/SpecialFunctions/Hypergeometric/RealSeries.lean
-  HGF2 -> MathWorld/SpecialFunctions/Hypergeometric/EulerIntegral.lean
-  HGF3 -> MathWorld/SpecialFunctions/Hypergeometric/GaussSummation.lean
+  HGF1 -> AppliedAnalysis/SpecialFunctions/Hypergeometric/RealSeries.lean
+  HGF2 -> AppliedAnalysis/SpecialFunctions/Hypergeometric/EulerIntegral.lean
+  HGF3 -> AppliedAnalysis/SpecialFunctions/Hypergeometric/GaussSummation.lean
 
 `ordinaryHypergeometric` itself is Mathlib's (top-level name, no namespace) and is NOT redefined here.
 The name `real_ordinaryHypergeometric_eq_tsum` is chosen to avoid clashing with Mathlib's

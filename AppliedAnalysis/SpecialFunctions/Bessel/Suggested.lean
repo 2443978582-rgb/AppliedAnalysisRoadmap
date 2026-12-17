@@ -6,9 +6,9 @@ It is never compiled (`lake build` does not include `MathWorldRoadmap`) and the 
 are intentional. When an item is implemented, its declarations are moved verbatim — same names, same
 parameter order, same conclusions — into the code path listed in `README.md` §4:
 
-  BES1 -> MathWorld/SpecialFunctions/Bessel/BesselJ.lean
-  BES2 -> MathWorld/SpecialFunctions/Bessel/BesselODE.lean
-  BES3 -> MathWorld/SpecialFunctions/Bessel/BesselAsymptotic.lean
+  BES1 -> AppliedAnalysis/SpecialFunctions/Bessel/BesselJ.lean
+  BES2 -> AppliedAnalysis/SpecialFunctions/Bessel/BesselODE.lean
+  BES3 -> AppliedAnalysis/SpecialFunctions/Bessel/BesselAsymptotic.lean
 
 Do not weaken a statement to make it provable; if an item turns out to be wrong, it is fixed here
 first (human-only file), not in the code repository.
