@@ -1,9 +1,9 @@
 # Subfield: LimitTheorems (极限定理)
 
-- Status: v0 — spec only, no code yet
+- Status: v1 — LT1–LT3 implemented (3/3)
 - Maintainer: human-only file. AI is read-only and must not modify anything in this directory
 - Parent area: [Probability & Statistics](../README.md)
-- Corresponding code: `AppliedAnalysis/ProbabilityStatistics/LimitTheorems/` (to be created on first implementation PR)
+- Corresponding code: `ProbabilityStatistics/LimitTheorems/` in `MathWorld-Code`
 
 ---
 
@@ -66,9 +66,9 @@ scratch.
 
 | # | Target | File | Main declarations | Difficulty |
 |---|--------|------|------------------|------------|
-| LT1 | Strong law of large numbers for i.i.d. integrable reals | `AppliedAnalysis/ProbabilityStatistics/LimitTheorems/StrongLaw.lean` | `strong_law_iid` | L3 |
-| LT2 | Central limit theorem for i.i.d. square-integrable reals | `AppliedAnalysis/ProbabilityStatistics/LimitTheorems/CentralLimit.lean` | `central_limit_iid` | L3 |
-| LT3 | de Moivre–Laplace: standardised binomial tends to `N (0, 1)` | `AppliedAnalysis/ProbabilityStatistics/LimitTheorems/BinomialApproximation.lean` | `binomial_cdf_tendsto_gaussian` | L4 |
+| LT1 | Strong law of large numbers for i.i.d. integrable reals | `ProbabilityStatistics/LimitTheorems/StrongLaw.lean` | `strong_law_iid` | L3 |
+| LT2 | Central limit theorem for i.i.d. square-integrable reals | `ProbabilityStatistics/LimitTheorems/CentralLimit.lean` | `central_limit_iid` | L3 |
+| LT3 | de Moivre–Laplace: standardised binomial tends to `N (0, 1)` | `ProbabilityStatistics/LimitTheorems/DeMoivreLaplace.lean` | `binomial_cdf_tendsto_gaussian` | L4 |
 
 > Authoritative signatures are in `Suggested.lean`; if the two disagree, `Suggested.lean` wins.
 

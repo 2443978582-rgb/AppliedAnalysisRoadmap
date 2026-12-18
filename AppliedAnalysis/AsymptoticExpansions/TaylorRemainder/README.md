@@ -1,6 +1,6 @@
 # Subfield: TaylorRemainder (泰勒余项)
 
-- Status: v4 — B4, B5 implemented; TR1 spec only
+- Status: v5 — TR1, B4, B5 implemented (3/3)
 - Maintainer: human-only file. AI is read-only and must not modify anything in this directory
 - Parent area: [Asymptotic Expansions](../README.md)
 - Corresponding code: `AppliedAnalysis/AsymptoticExpansions/TaylorRemainder/` in `MathWorld-Code`

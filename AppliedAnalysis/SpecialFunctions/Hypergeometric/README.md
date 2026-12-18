@@ -1,9 +1,9 @@
 # Subfield: Hypergeometric (超几何函数)
 
-- Status: v0 — spec only, no code yet
+- Status: v1 — HGF1 implemented; HGF2, HGF3 spec only
 - Maintainer: human-only file. AI is read-only and must not modify anything in this directory
 - Parent area: [Special Functions](../README.md)
-- Corresponding code: `AppliedAnalysis/SpecialFunctions/Hypergeometric/` (to be created on first implementation PR)
+- Corresponding code: `AppliedAnalysis/SpecialFunctions/Hypergeometric/` in `MathWorld-Code`
 
 ---
 

@@ -1,11 +1,11 @@
 # Area: Probability & Statistics (概率论与数理统计)
 
-- Status: v0 — spec only, no code yet (all three subfields)
+- Status: v1 — all three subfields implemented (10 of 10 items)
 - Maintainer: human-only file. AI is read-only and must not modify anything in this directory
-- Corresponding code: `AppliedAnalysis/ProbabilityStatistics/` (to be created on first implementation PR)
-- Directory mapping: this roadmap directory is `Probability&Statistics`; the code directory is
-  `AppliedAnalysis/ProbabilityStatistics/`, because `&` is not a legal Lean module name and cannot appear in
-  an `import` line
+- Corresponding code: `ProbabilityStatistics/`
+- Directory mapping: the roadmap directory and the code directory share the name
+  `ProbabilityStatistics`; the figure's title «Probability & Statistics» cannot be used verbatim
+  because `&` is not a legal Lean module name and cannot appear in an `import` line
 
 Section 6 of the Applied Analysis classification («概率论与数理统计 / Probability & Statistics»):
 the measure-theoretic **probability space**, the **limit theorems** that turn independence into
@@ -15,9 +15,9 @@ asymptotics, and the **statistical inference** that consumes those limits.
 
 | Subfield | Status | Items | Code directory |
 |----------|--------|-------|----------------|
-| [ProbabilitySpace](ProbabilitySpace/README.md) | v0 — spec only | 3 | `AppliedAnalysis/ProbabilityStatistics/ProbabilitySpace/` |
-| [LimitTheorems](LimitTheorems/README.md) | v0 — spec only | 3 | `AppliedAnalysis/ProbabilityStatistics/LimitTheorems/` |
-| [StatisticalInference](StatisticalInference/README.md) | v0 — spec only | 4 | `AppliedAnalysis/ProbabilityStatistics/StatisticalInference/` |
+| [ProbabilitySpace](ProbabilitySpace/README.md) | v1 — PS1–PS3 implemented | 3 | `ProbabilityStatistics/ProbabilitySpace/` |
+| [LimitTheorems](LimitTheorems/README.md) | v1 — LT1–LT3 implemented | 3 | `ProbabilityStatistics/LimitTheorems/` |
+| [StatisticalInference](StatisticalInference/README.md) | v1 — SI1–SI4 implemented | 4 | `ProbabilityStatistics/StatisticalInference/` |
 
 ## Reading order
 
@@ -53,7 +53,7 @@ both — an estimator is judged by its bias (an expectation) and by its consiste
 - [ ] `../MathWorldReview/scripts/source-guard.sh MathWorld` passes
 - [ ] added ≤ 2000 lines, single file ≤ 1000 lines
 - [ ] declaration names, parameter order, and conclusions match the subfield `Suggested.lean` exactly
-- [ ] the code file lives in `AppliedAnalysis/ProbabilityStatistics/<Subfield>/`
+- [ ] the code file lives in `ProbabilityStatistics/<Subfield>/`
 
 ## References
 

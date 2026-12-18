@@ -1,8 +1,8 @@
 # Area: Differential Equations
 
-- Status: v0 — spec only, no code yet (all three subfields)
+- Status: v1 — `SingularPerturbation` and `BoundaryLayer` complete (6 items); `ODESolving` has `ODE1` only
 - Maintainer: human-only file. AI is read-only and must not modify anything in this directory
-- Corresponding code: `AppliedAnalysis/DifferentialEquations/` (to be created on first implementation PR)
+- Corresponding code: `AppliedAnalysis/DifferentialEquations/` in `MathWorld-Code`
 
 Third branch of the Applied Analysis classification: ordinary differential equations, their
 **singular perturbations**, and the **boundary-layer analysis** that resolves them.
@@ -11,9 +11,9 @@ Third branch of the Applied Analysis classification: ordinary differential equat
 
 | Subfield | Status | Items | Code directory |
 |----------|--------|-------|----------------|
-| [ODESolving](ODESolving/README.md) | v0 — spec only | 3 | `AppliedAnalysis/DifferentialEquations/ODESolving/` |
-| [SingularPerturbation](SingularPerturbation/README.md) | v0 — spec only | 3 | `AppliedAnalysis/DifferentialEquations/SingularPerturbation/` |
-| [BoundaryLayer](BoundaryLayer/README.md) | v0 — spec only | 3 | `AppliedAnalysis/DifferentialEquations/BoundaryLayer/` |
+| [ODESolving](ODESolving/README.md) | v1 — ODE1 implemented; ODE2, ODE3 spec only | 3 | `AppliedAnalysis/DifferentialEquations/ODESolving/` |
+| [SingularPerturbation](SingularPerturbation/README.md) | v1 — SP1–SP3 implemented | 3 | `AppliedAnalysis/DifferentialEquations/SingularPerturbation/` |
+| [BoundaryLayer](BoundaryLayer/README.md) | v1 — BL1–BL3 implemented | 3 | `AppliedAnalysis/DifferentialEquations/BoundaryLayer/` |
 
 ## Reading order
 

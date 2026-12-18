@@ -24,17 +24,20 @@ MathWorldRoadmap  ──(read)──▶  MathWorld-Code  ──(checked by)─�
 MathWorldRoadmap/
 ├── README.md              # this file: rules and index
 ├── CONTRIBUTING.md        # how to write a spec item
-├── <Area>/                # one directory per mathematical area (4 of them)
-│   ├── README.md          #   area scope, conventions, per-area acceptance criteria
-│   └── <Subfield>/        #   one directory per subfield; the directory name IS the subfield name
-│       ├── README.md      #     scope, delivery checklist, per-item acceptance details
-│       └── Suggested.lean #     authoritative signatures (with `sorry`, not built)
+├── AppliedAnalysis/       # areas 1–4 of «3. 应用分析 / Applied Analysis»
+│   └── <Area>/            #   one directory per area
+│       └── <Subfield>/    #   one directory per subfield; the name IS the subfield name
+│           ├── README.md      # scope, delivery checklist, per-item acceptance details
+│           └── Suggested.lean # authoritative signatures (with `sorry`, not built)
+├── ProbabilityStatistics/ # area 5 («6. 概率论与数理统计»), no area wrapper directory
+│   └── <Subfield>/        #   README.md + Suggested.lean
 ├── rubrics/               # adversarial review criteria (human judgement)
 └── _template/             # copy this to start a new area / subfield
 ```
 
-Two levels, never three: an area directory contains only `README.md` and subfield directories; a
-subfield directory contains exactly one `README.md` and one `Suggested.lean`. Material inside a
+Never deeper than an area: an area directory contains only `README.md` and subfield directories; a
+subfield directory contains exactly one `README.md` and one `Suggested.lean`. Areas 1–4 are grouped
+under `AppliedAnalysis/`, area 5 sits at the root; the grouping directory itself holds no files. Material inside a
 subfield is organized by *item* (one checklist row ⇄ one file in the code repository), not by a
 further directory level.
 
@@ -47,11 +50,11 @@ implemented later.
 
 | Area | Subfields | Status | Items | Code in |
 |------|-----------|--------|-------|---------|
-| [LaplaceMethod](AppliedAnalysis/LaplaceMethod/README.md) | ElementaryIntegrals, LaplaceAsymptotics, LargeDeviations | v5 — 2 of 3 subfields implemented | 15 | `AppliedAnalysis/LaplaceMethod/` |
-| [AsymptoticExpansions](AppliedAnalysis/AsymptoticExpansions/README.md) | TaylorRemainder, WatsonLemma, StirlingFormula, GammaAsymptotics | v4 — 3 of 4 subfields implemented | 10 | `AppliedAnalysis/AsymptoticExpansions/` |
-| [DifferentialEquations](AppliedAnalysis/DifferentialEquations/README.md) | ODESolving, SingularPerturbation, BoundaryLayer | v0 — spec only, no code yet | 9 | not created yet |
-| [SpecialFunctions](AppliedAnalysis/SpecialFunctions/README.md) | Bessel, Legendre, Hypergeometric | v0 — spec only, no code yet | 9 | not created yet |
-| [Probability&Statistics](Probability&Statistics/README.md) | ProbabilitySpace, LimitTheorems, StatisticalInference | v0 — spec only, no code yet | 10 | not created yet |
+| [LaplaceMethod](AppliedAnalysis/LaplaceMethod/README.md) | ElementaryIntegrals, LaplaceAsymptotics, LargeDeviations | v6 — 14 of 15 items implemented (`EI2` pending) | 15 | `AppliedAnalysis/LaplaceMethod/` |
+| [AsymptoticExpansions](AppliedAnalysis/AsymptoticExpansions/README.md) | TaylorRemainder, WatsonLemma, StirlingFormula, GammaAsymptotics | v5 — all 4 subfields implemented (10 of 10) | 10 | `AppliedAnalysis/AsymptoticExpansions/` |
+| [DifferentialEquations](AppliedAnalysis/DifferentialEquations/README.md) | ODESolving, SingularPerturbation, BoundaryLayer | v1 — 7 of 9 items implemented | 9 | `AppliedAnalysis/DifferentialEquations/` |
+| [SpecialFunctions](AppliedAnalysis/SpecialFunctions/README.md) | Bessel, Legendre, Hypergeometric | v1 — 3 of 9 items implemented (one per subfield) | 9 | `AppliedAnalysis/SpecialFunctions/` |
+| [ProbabilityStatistics](ProbabilityStatistics/README.md) | ProbabilitySpace, LimitTheorems, StatisticalInference | v1 — all 3 subfields implemented (10 of 10) | 10 | `ProbabilityStatistics/` |
 
 Old item identifiers (`A1`–`A11`, `B1`–`B5`) are kept as-is for traceability and now live in the
 subfield directories listed above; new subfields use short prefixes (`EI`, `LD`, `TR`, `GA`, `ODE`,

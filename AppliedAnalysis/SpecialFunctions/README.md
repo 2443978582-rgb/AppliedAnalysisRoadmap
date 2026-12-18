@@ -1,8 +1,8 @@
 # Area: Special Functions
 
-- Status: v0 — spec only, no code yet (all three subfields)
+- Status: v1 — one item per subfield implemented (`BES1`, `LEG1`, `HGF1`); 3 of 9 items overall
 - Maintainer: human-only file. AI is read-only and must not modify anything in this directory
-- Corresponding code: `AppliedAnalysis/SpecialFunctions/` (to be created on first implementation PR)
+- Corresponding code: `AppliedAnalysis/SpecialFunctions/` in `MathWorld-Code`
 
 Fourth branch of the Applied Analysis classification: the classical special functions that the
 asymptotic methods of the other three areas are applied to.
@@ -11,9 +11,9 @@ asymptotic methods of the other three areas are applied to.
 
 | Subfield | Status | Items | Code directory |
 |----------|--------|-------|----------------|
-| [Bessel](Bessel/README.md) | v0 — spec only | 3 | `AppliedAnalysis/SpecialFunctions/Bessel/` |
-| [Legendre](Legendre/README.md) | v0 — spec only | 3 | `AppliedAnalysis/SpecialFunctions/Legendre/` |
-| [Hypergeometric](Hypergeometric/README.md) | v0 — spec only | 3 | `AppliedAnalysis/SpecialFunctions/Hypergeometric/` |
+| [Bessel](Bessel/README.md) | v1 — BES1 implemented; BES2, BES3 spec only | 3 | `AppliedAnalysis/SpecialFunctions/Bessel/` |
+| [Legendre](Legendre/README.md) | v1 — LEG1 implemented; LEG2, LEG3 spec only | 3 | `AppliedAnalysis/SpecialFunctions/Legendre/` |
+| [Hypergeometric](Hypergeometric/README.md) | v1 — HGF1 implemented; HGF2, HGF3 spec only | 3 | `AppliedAnalysis/SpecialFunctions/Hypergeometric/` |
 
 ## Reading order
 

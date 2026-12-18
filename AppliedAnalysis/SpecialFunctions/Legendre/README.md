@@ -1,9 +1,9 @@
 # Subfield: Legendre (Legendre 多项式)
 
-- Status: v0 — spec only, no code yet
+- Status: v1 — LEG1 implemented; LEG2, LEG3 spec only
 - Maintainer: human-only file. AI is read-only and must not modify anything in this directory
 - Parent area: [Special Functions](../README.md)
-- Corresponding code: `AppliedAnalysis/SpecialFunctions/Legendre/` (to be created on first implementation PR)
+- Corresponding code: `AppliedAnalysis/SpecialFunctions/Legendre/` in `MathWorld-Code`
 
 ---
 

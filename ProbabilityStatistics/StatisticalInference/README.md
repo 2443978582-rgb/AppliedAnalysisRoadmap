@@ -1,9 +1,9 @@
 # Subfield: StatisticalInference (统计推断)
 
-- Status: v0 — spec only, no code yet
+- Status: v1 — SI1–SI4 implemented (4/4)
 - Maintainer: human-only file. AI is read-only and must not modify anything in this directory
 - Parent area: [Probability & Statistics](../README.md)
-- Corresponding code: `AppliedAnalysis/ProbabilityStatistics/StatisticalInference/` (to be created on first implementation PR)
+- Corresponding code: `ProbabilityStatistics/StatisticalInference/` in `MathWorld-Code`
 
 ---
 
@@ -67,10 +67,10 @@ the signature must stay the one in `Suggested.lean`.
 
 | # | Target | File | Main declarations | Difficulty |
 |---|--------|------|------------------|------------|
-| SI1 | Bias of an estimator; consistency via convergence in measure | `AppliedAnalysis/ProbabilityStatistics/StatisticalInference/Estimation.lean` | `bias`, `unbiased_iff`, `consistent_iff_tendstoInMeasure` | L2 |
-| SI2 | Randomized tests: size and power | `AppliedAnalysis/ProbabilityStatistics/StatisticalInference/HypothesisTest.lean` | `IsTest`, `testSize`, `testPower`, `testPower_mono` | L2 |
-| SI3 | Log-likelihood and existence of an MLE | `AppliedAnalysis/ProbabilityStatistics/StatisticalInference/MaximumLikelihood.lean` | `logLikelihood`, `IsMLEOn`, `exists_mle` | L3 |
-| SI4 | Posterior by tilting and normalising the prior | `AppliedAnalysis/ProbabilityStatistics/StatisticalInference/Bayesian.lean` | `posterior`, `isProbabilityMeasure_posterior`, `posterior_apply_univ` | L3 |
+| SI1 | Bias of an estimator; consistency via convergence in measure | `ProbabilityStatistics/StatisticalInference/Estimation.lean` | `bias`, `unbiased_iff`, `consistent_iff_tendstoInMeasure` | L2 |
+| SI2 | Randomized tests: size and power | `ProbabilityStatistics/StatisticalInference/HypothesisTest.lean` | `IsTest`, `testSize`, `testPower`, `testPower_mono` | L2 |
+| SI3 | Log-likelihood and existence of an MLE | `ProbabilityStatistics/StatisticalInference/MaximumLikelihood.lean` | `logLikelihood`, `IsMLEOn`, `exists_mle` | L3 |
+| SI4 | Posterior by tilting and normalising the prior | `ProbabilityStatistics/StatisticalInference/Bayesian.lean` | `posterior`, `isProbabilityMeasure_posterior`, `posterior_apply_univ` | L3 |
 
 > Authoritative signatures are in `Suggested.lean`; if the two disagree, `Suggested.lean` wins.
 

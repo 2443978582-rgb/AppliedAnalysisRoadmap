@@ -1,9 +1,9 @@
 # Subfield: SingularPerturbation (奇异摄动)
 
-- Status: v0 — spec only, no code yet
+- Status: v1 — SP1–SP3 implemented (3/3)
 - Maintainer: human-only file. AI is read-only and must not modify anything in this directory
 - Parent area: [Differential Equations](../README.md)
-- Corresponding code: `AppliedAnalysis/DifferentialEquations/SingularPerturbation/` (to be created on first implementation PR)
+- Corresponding code: `AppliedAnalysis/DifferentialEquations/SingularPerturbation/` in `MathWorld-Code`
 
 ---
 

@@ -1,9 +1,9 @@
 # Subfield: ODESolving (常微分方程求解)
 
-- Status: v0 — spec only, no code yet
+- Status: v1 — ODE1 implemented; ODE2, ODE3 spec only
 - Maintainer: human-only file. AI is read-only and must not modify anything in this directory
 - Parent area: [Differential Equations](../README.md)
-- Corresponding code: `AppliedAnalysis/DifferentialEquations/ODESolving/` (to be created on first implementation PR)
+- Corresponding code: `AppliedAnalysis/DifferentialEquations/ODESolving/` in `MathWorld-Code`
 
 ---
 

@@ -1,6 +1,6 @@
 # Area: Asymptotic Expansions
 
-- Status: v4 — `WatsonLemma`, `TaylorRemainder`, `StirlingFormula` implemented; `GammaAsymptotics` spec only
+- Status: v5 — all four subfields implemented (10 of 10 items)
 - Maintainer: human-only file. AI is read-only and must not modify anything in this directory
 - Corresponding code: `AppliedAnalysis/AsymptoticExpansions/` in the `MathWorld-Code` repository
 
@@ -12,10 +12,10 @@ standard expansions that come out of it (Stirling, Gamma).
 
 | Subfield | Status | Items | Code directory |
 |----------|--------|-------|----------------|
-| [TaylorRemainder](TaylorRemainder/README.md) | v4 — B4, B5 implemented; TR1 spec only | 3 | `AppliedAnalysis/AsymptoticExpansions/TaylorRemainder/` |
+| [TaylorRemainder](TaylorRemainder/README.md) | v5 — TR1, B4, B5 implemented | 3 | `AppliedAnalysis/AsymptoticExpansions/TaylorRemainder/` |
 | [WatsonLemma](WatsonLemma/README.md) | v4 — A5, B3 implemented | 2 | `AppliedAnalysis/AsymptoticExpansions/WatsonLemma/` |
 | [StirlingFormula](StirlingFormula/README.md) | v4 — A9, A10 implemented | 2 | `AppliedAnalysis/AsymptoticExpansions/StirlingFormula/` |
-| [GammaAsymptotics](GammaAsymptotics/README.md) | v0 — spec only, no code yet | 3 | not created yet |
+| [GammaAsymptotics](GammaAsymptotics/README.md) | v1 — GA1–GA3 implemented | 3 | `AppliedAnalysis/AsymptoticExpansions/GammaAsymptotics/` |
 
 ## Reading order
 

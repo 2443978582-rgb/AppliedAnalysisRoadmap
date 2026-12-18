@@ -1,6 +1,6 @@
 # Area: Laplace Method
 
-- Status: v5 — 2 of 3 subfields implemented (`ElementaryIntegrals`, `LaplaceAsymptotics`), `LargeDeviations` spec only
+- Status: v6 — 14 of 15 items implemented; all three subfields have code, only `EI2` remains spec only
 - Maintainer: human-only file. AI is read-only and must not modify anything in this directory
 - Corresponding code: `AppliedAnalysis/LaplaceMethod/` in the `MathWorld-Code` repository
 
@@ -15,9 +15,9 @@ material is organized by theorem group (the file column of the subfield checklis
 
 | Subfield | Status | Items | Code directory |
 |----------|--------|-------|----------------|
-| [ElementaryIntegrals](ElementaryIntegrals/README.md) | v2 — A4, A11 implemented; EI1, EI2 spec only | 4 | `AppliedAnalysis/LaplaceMethod/ElementaryIntegrals/` |
+| [ElementaryIntegrals](ElementaryIntegrals/README.md) | v3 — A4, A11, EI1 implemented; EI2 spec only | 4 | `AppliedAnalysis/LaplaceMethod/ElementaryIntegrals/` |
 | [LaplaceAsymptotics](LaplaceAsymptotics/README.md) | v4 — implemented | 8 | `AppliedAnalysis/LaplaceMethod/LaplaceAsymptotics/` |
-| [LargeDeviations](LargeDeviations/README.md) | v0 — spec only, no code yet | 3 | not created yet |
+| [LargeDeviations](LargeDeviations/README.md) | v1 — LD1–LD3 implemented | 3 | `AppliedAnalysis/LaplaceMethod/LargeDeviations/` |
 
 ## Reading order
 

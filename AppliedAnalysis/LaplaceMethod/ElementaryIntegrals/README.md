@@ -1,6 +1,6 @@
 # Subfield: ElementaryIntegrals (指数积分)
 
-- Status: v2 — A4 and A11 implemented; EI1, EI2 spec only
+- Status: v3 — A4, A11, EI1 implemented; EI2 spec only
 - Maintainer: human-only file. AI is read-only and must not modify anything in this directory
 - Parent area: [Laplace Method](../README.md)
 - Corresponding code: `AppliedAnalysis/LaplaceMethod/ElementaryIntegrals/` in `MathWorld-Code`
